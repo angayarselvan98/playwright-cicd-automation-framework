@@ -36,6 +36,5 @@ test('original resetore functionality check', async ({ page }) => {
   // Expects page to have a heading with the name of Installation.
   await expect(page.getByRole('heading', { name: 'angayar' })).toBeVisible();
 
-// second version commit of revert 
-// second version commit of revert 
+// First version commit of revert 
 });
