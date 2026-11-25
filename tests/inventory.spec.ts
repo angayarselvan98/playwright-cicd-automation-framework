@@ -36,5 +36,5 @@ test('original resetore functionality check', async ({ page }) => {
   // Expects page to have a heading with the name of Installation.
   await expect(page.getByRole('heading', { name: 'angayar' })).toBeVisible();
 
-  // Pushed code for retore in remote respository and checking the functionality of git hub action for restore functionality
+// Modified and add to stagging areaa like (git add .)
 });
