@@ -36,5 +36,5 @@ test('original resetore functionality check', async ({ page }) => {
   // Expects page to have a heading with the name of Installation.
   await expect(page.getByRole('heading', { name: 'angayar' })).toBeVisible();
 
-// Modified and add to stagging areaa like (git add .)
+// Modified and add to stagging areaa like (git add . only)
 });
