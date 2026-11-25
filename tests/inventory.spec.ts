@@ -37,4 +37,5 @@ test('original resetore functionality check', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'angayar' })).toBeVisible();
 
 // First version commit of revert 
+// reverted and pushed to feature branch
 });
