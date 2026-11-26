@@ -60,6 +60,9 @@ jobs:
         else
           npx playwright test --project="$TEST_BROWSER"
         fi
+    - name: Success message
+      if: success()
+      run: echo "All tests passed - Checking for conditional run"
 
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
