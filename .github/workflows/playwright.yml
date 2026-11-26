@@ -64,6 +64,10 @@ jobs:
       if: success()
       run: echo "All tests passed - Checking for conditional run"
 
+    - name: Success message
+      if: failure()
+      run: echo "Some tests failed - Checking for conditional run"
+
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
