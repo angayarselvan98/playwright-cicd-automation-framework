@@ -1,0 +1,393 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e13]:
+    - generic [ref=e16]:
+      - generic [ref=e18]:
+        - generic [ref=e27]:
+          - generic [ref=e29]:
+            - img "Image" [ref=e32]
+            - img "Image" [ref=e35]
+          - link [ref=e37] [cursor=pointer]:
+            - /url: /flights-travel-uhp-at-store?marketplace=FKT
+            - img "Image" [ref=e40]
+            - img "Image" [ref=e43]
+        - generic [ref=e53]:
+          - generic [ref=e54]: Location not set
+          - generic [ref=e59]: Select delivery location
+      - banner [ref=e70]:
+        - generic [ref=e74]:
+          - button "Search for Products, Brands and More" [ref=e75] [cursor=pointer]:
+            - img "Search Icon" [ref=e76]
+          - textbox "Search for Products, Brands and More" [ref=e80]
+        - generic [ref=e81]:
+          - generic [ref=e86]:
+            - link "Login" [ref=e87] [cursor=pointer]:
+              - /url: /login?ret=/
+              - img "Login" [ref=e88]
+            - img "Chevron" [ref=e90]
+          - generic [ref=e95]:
+            - link "More" [ref=e96] [cursor=pointer]:
+              - /url: "#"
+            - img "Chevron" [ref=e98]
+          - link "Cart Cart" [ref=e101] [cursor=pointer]:
+            - /url: /viewcart?marketplace=FLIPKART
+            - img "Cart" [ref=e102]
+            - generic [ref=e103]: Cart
+      - generic [ref=e105]:
+        - link [ref=e110] [cursor=pointer]:
+          - /url: https://www.flipkart.com/
+          - heading "For You" [ref=e116]
+        - link "Fashion" [ref=e121] [cursor=pointer]:
+          - /url: /ss-26-base-inline-at-store
+        - link "Mobiles" [ref=e132] [cursor=pointer]:
+          - /url: /mobile-phones-store
+        - link "Electronics" [ref=e143] [cursor=pointer]:
+          - /url: /new-elec-clp-march-at-store
+        - link "Beauty" [ref=e154] [cursor=pointer]:
+          - /url: /bpc-bau-new-inline-at-store
+        - link "Home" [ref=e165] [cursor=pointer]:
+          - /url: /home-kitchen-25-at-store
+        - link "Appliances" [ref=e176] [cursor=pointer]:
+          - /url: /tv-and-appliances-inline-ab-at-store
+        - link "Toys, baby.." [ref=e187] [cursor=pointer]:
+          - /url: /toysbc-new26-inline-at-store
+        - link "Food & Health" [ref=e198] [cursor=pointer]:
+          - /url: /fnhc-2025-new-at-store
+        - link "Auto Accessories" [ref=e209] [cursor=pointer]:
+          - /url: /aa-2025-new-at-store
+        - link "Sports & Fitness" [ref=e220] [cursor=pointer]:
+          - /url: /sf-inline-2025-at-store
+        - link "Furniture" [ref=e231] [cursor=pointer]:
+          - /url: /india-ka-furniture-studio-inlines-at-store
+        - link "Books" [ref=e242] [cursor=pointer]:
+          - /url: /books-at-store
+        - link "2 Wheelers" [ref=e253] [cursor=pointer]:
+          - /url: /twowheelers-at-store
+    - generic [ref=e267]:
+      - generic [ref=e282]:
+        - link [ref=e289] [cursor=pointer]:
+          - /url: /osp/cil/~cs-k5nm0viumb/pr?sid=osp%2Ccil&collection-tab-name=Footwear&param=12938475&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=VNEFSYWF20PZ_IAD
+          - img "Image" [ref=e292]
+        - link [ref=e299] [cursor=pointer]:
+          - /url: /samsung-galaxy-a36-5g-dark-blue-128-gb/p/itmfbcf889169338?pid=MOBHNJ8FRCKPXUAS&param=46275&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=V0RWZID3ZQYL_IAD
+          - img "Image" [ref=e302]
+        - link [ref=e309] [cursor=pointer]:
+          - /url: /mivi-one-5g-green-128-gb/p/itm596121720eed0?pid=MOBHR3ZPGHBTGAUG&marketplace=FLIPKART&lid=LSTMOBHR3ZPGHBTGAUG0YU7DT&fm=organic&pageUID=1796384229514&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=ZL3J1GWX5U4H_AD
+          - img "Image" [ref=e312]
+        - link [ref=e319] [cursor=pointer]:
+          - /url: /samsung-galaxy-s25-5g-snapdragon-navy-128-gb/p/itm957543a944c80?pid=MOBHQDMKCCDK2VT7&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=1RTEIQ6J7IDG_AD
+          - img "Image" [ref=e322]
+        - link [ref=e329] [cursor=pointer]:
+          - /url: /laptops/~cs-gec7k8j3zl/pr?sid=6bo%2Cb5g&collection-tab-name=Laptops&sort=price_asc&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=1FFMOUY8O2H6_AD
+          - img "Image" [ref=e332]
+        - link [ref=e339] [cursor=pointer]:
+          - /url: /samsung-galaxy-s25-fe-5g-jetblack-128-gb/p/itm90e887b150eea?pid=MOBHQCH6FPTX5FZ2&marketplace=FLIPKART&lid=LSTMOBHQCH6FPTX5FZ26HBEZT&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=6BFUEHPHSPYH_IAD
+          - img "Image" [ref=e342]
+        - link [ref=e349] [cursor=pointer]:
+          - /url: /flights-travel-uhp-at-store?param=Travel-HPW-7-Msite-Flights-2-3PM-8-9PM&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=LMU94UCN77Z3_IAD
+          - img "Image" [ref=e352]
+        - link [ref=e359] [cursor=pointer]:
+          - /url: /laptops/~cs-djjxkjhrpk/pr?sid=6bo%2Cb5g&collection-tab-name=Laptops&sort=price_asc&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=8CWDT2Q5OR0B_AD
+          - img "Image" [ref=e362]
+        - link [ref=e369] [cursor=pointer]:
+          - /url: /kitchen-cookware-serveware/gas-stove-accessories/gas-stoves/pr?sid=upp%2Cd7m%2Cuhm&marketplace=FLIPKART&param=98703&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=BL57TBCC68II_IAD
+          - img "Image" [ref=e372]
+        - link [ref=e379] [cursor=pointer]:
+          - /url: /hmd-vibe2-5g-nordic-blue-128-gb/p/itm71c3ae6df2a26?pid=MOBHN6XYNGZQCBWB&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=ZFA8BOWQTVVU_AD
+          - img "Image" [ref=e382]
+      - generic [ref=e403]:
+        - generic [ref=e404]: In The Spotlight
+        - generic [ref=e410]:
+          - generic [ref=e411]:
+            - link [ref=e416] [cursor=pointer]:
+              - /url: /beauty-and-grooming/~cs-diwj61w4u6/pr?sid=g9b&collection-tab-name=O3%2B&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=E74U99C73XSG_AD
+              - img "Image" [ref=e419]
+            - link [ref=e424] [cursor=pointer]:
+              - /url: /vehicles/bikes-scooters/~cs-rtzt8pb8qf/pr?sid=7dk%2C0aj&collection-tab-name=Hero+destini+series&pageCriteria=default&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=MOCCZ4UY5IKL_AD
+              - img "Image" [ref=e427]
+            - link [ref=e432] [cursor=pointer]:
+              - /url: /g9b/~cs-01ueqvm2k1/pr?sid=g9b&collection-tab-name=Denver+perfume&param=62894&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=4QKPQRNEPGSQ_AD
+              - img "Image" [ref=e435]
+            - link [ref=e440] [cursor=pointer]:
+              - /url: /beauty-and-grooming/~cs-ztpql9whpw/pr?sid=g9b&collection-tab-name=Cetaphil+Sun+Mois&pageCriteria=default&sort=recency_desc&p%5B%5D=facets.brand%255B%255D%3DCetaphil&param=6289312&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=Z8VYK5Y5UHAM_AD
+              - img "Image" [ref=e443]
+            - link [ref=e448] [cursor=pointer]:
+              - /url: /audio-video/~cs-itty3pww9m/pr?sid=0pm&collection-tab-name=BOAT_PA&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=HLCAZ8IU93FX_AD
+              - img "Image" [ref=e451]
+            - link [ref=e456] [cursor=pointer]:
+              - /url: /love-beauty-planet-argan-oil-lavender-sulfate-free-smooth-serene-shampoo/p/itmc51b8c145efa5?pid=HOLGQ9CWGAP2XTXX&lid&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=9PMHWXTHRCDY_AD
+              - img "Image" [ref=e459]
+            - link [ref=e464] [cursor=pointer]:
+              - /url: /vehicles/bikes-scooters/~cs-u448nw5emn/pr?sid=7dk%2C0aj&collection-tab-name=Hero+Glamour&pageCriteria=default&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=WXBF8Q5V2EDM_AD
+              - img "Image" [ref=e467]
+            - link [ref=e472] [cursor=pointer]:
+              - /url: /beauty-and-grooming/~cs-z91cl7wlev/pr?sid=g9b&collection-tab-name=total&sort=recency_desc&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=Z6NEMTAL3YIS_AD
+              - img "Image" [ref=e475]
+            - link [ref=e480] [cursor=pointer]:
+              - /url: /clo/~cs-q0bmrprc3m/pr?sid=clo&collection-tab-name=yazole&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=NAWBJZOPOGFI_AD
+              - img "Image" [ref=e483]
+            - link [ref=e488] [cursor=pointer]:
+              - /url: /0pm/~cs-4mg3oo66g0/pr?sid=0pm&collection-tab-name=Boat_PA&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=K31DUDO82UDW_AD
+              - img "Image" [ref=e491]
+          - button [ref=e492]
+      - generic [ref=e495]:
+        - link "4.6 (25,798) Samsung Galaxy S25 5G Snapdragon (Navy, 256 GB) ₹1,14,999 ₹66,499 ₹61,749 with Bank offer" [ref=e507] [cursor=pointer]:
+          - /url: /samsung-galaxy-s25-5g-snapdragon-navy-256-gb/p/itm21a6fef66d537?pid=MOBHQCH6WUTZHHBH&lid=LSTMOBHQCH6WUTZHHBHIJDIBU&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjY2NDk5In0=
+          - generic [ref=e513]:
+            - generic [ref=e514]: "4.6"
+            - generic [ref=e517]: (25,798)
+          - generic [ref=e518]:
+            - generic [ref=e519]: Samsung
+            - generic [ref=e520]: Galaxy S25 5G Snapdragon (Navy, 256 GB)
+          - generic [ref=e521]:
+            - generic [ref=e522]: ₹1,14,999
+            - generic [ref=e523]: ₹66,499
+          - generic [ref=e524]: ₹61,749 with Bank offer
+        - link "Image 4.2 (18,106) Flipkart SmartBuy Apple iPhone 15 Back Cover ₹999 ₹150" [ref=e536] [cursor=pointer]:
+          - /url: /flipkart-smartbuy-apple-iphone-15-back-cover/p/itmb6bef498b56d5?pid=ACCH9QZZZJE8BBCQ&lid=LSTACCH9QZZZJE8BBCQTSYIWO&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjE1MCJ9
+          - img "Image" [ref=e540]
+          - generic [ref=e544]:
+            - generic [ref=e545]: "4.2"
+            - generic [ref=e548]: (18,106)
+          - generic [ref=e549]:
+            - generic [ref=e550]: Flipkart SmartBuy
+            - generic [ref=e551]: Apple iPhone 15 Back Cover
+          - generic [ref=e552]:
+            - generic [ref=e553]: ₹999
+            - generic [ref=e554]: ₹150
+        - link "Image Value 365 be in trend Metal Silver Bracelet ₹1,999 ₹373" [ref=e566] [cursor=pointer]:
+          - /url: /trend-metal-silver-bracelet/p/itm0b8c9432ab09b?pid=BBAHK5A8BRQEZQAM&lid=LSTBBAHK5A8BRQEZQAMRUCKGB&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjM3MyJ9
+          - generic [ref=e567]:
+            - img "Image" [ref=e570]
+            - generic [ref=e573]: Value 365
+          - generic [ref=e578]:
+            - generic [ref=e579]: be in trend
+            - generic [ref=e580]: Metal Silver Bracelet
+          - generic [ref=e581]:
+            - generic [ref=e582]: ₹1,999
+            - generic [ref=e583]: ₹373
+        - link "Value 365 fobras Analog Watch - For Men FOBRASWATCH ₹1,299 ₹255 ₹242 with Bank offer" [ref=e598] [cursor=pointer]:
+          - /url: /fobras-analog-watch-men/p/itm2a277fb6067b0?pid=WATHZEDBHU2XRBHC&lid=LSTWATHZEDBHU2XRBHCEEAT5V&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjI1NSJ9
+          - generic [ref=e599]: Value 365
+          - generic [ref=e608]:
+            - generic [ref=e609]: fobras
+            - generic [ref=e610]: Analog Watch - For Men FOBRASWATCH
+          - generic [ref=e611]:
+            - generic [ref=e612]: ₹1,299
+            - generic [ref=e613]: ₹255
+          - generic [ref=e617]: ₹242 with Bank offer
+      - generic [ref=e618]:
+        - link "4 (1,208) KIMAYRA Women Pure Cotton Kurta Pant Attached Dupatta Set ₹3,599 ₹1,253" [ref=e630] [cursor=pointer]:
+          - /url: /kimayra-women-kurta-pant-attached-dupatta-set/p/itmfe7dd3eb8dafe?pid=ETHHBGX3TMVCWCHW&lid=LSTETHHBGX3TMVCWCHWIHJFCU&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjEyNTMifQ==
+          - generic [ref=e636]:
+            - generic [ref=e637]: "4"
+            - generic [ref=e640]: (1,208)
+          - generic [ref=e641]:
+            - generic [ref=e642]: KIMAYRA
+            - generic [ref=e643]: Women Pure Cotton Kurta Pant Attached Dupatta Set
+          - generic [ref=e644]:
+            - generic [ref=e645]: ₹3,599
+            - generic [ref=e646]: ₹1,253
+        - link "4.3 (307) Seiko Automatic Analog Watch - For Men SSK003K1 ₹55,000 ₹49,500 ₹47,025 with Bank offer" [ref=e658] [cursor=pointer]:
+          - /url: /seiko-ssk003k1-gmt-automatic-analog-watch-men/p/itma9133e1e5fd97?pid=WATGXY4RUV2GJ8PZ&lid=LSTWATGXY4RUV2GJ8PZOFTHDS&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjQ5NTAwIn0=
+          - generic [ref=e664]:
+            - generic [ref=e665]: "4.3"
+            - generic [ref=e668]: (307)
+          - generic [ref=e669]:
+            - generic [ref=e670]: Seiko
+            - generic [ref=e671]: Automatic Analog Watch - For Men SSK003K1
+          - generic [ref=e672]:
+            - generic [ref=e673]: ₹55,000
+            - generic [ref=e674]: ₹49,500
+          - generic [ref=e675]: ₹47,025 with Bank offer
+        - link "Image Value 365 Truvex Engineered Wood Study Table ₹1,999 ₹1,000 ₹950 with Bank offer" [ref=e687] [cursor=pointer]:
+          - /url: /truvex-engineered-wood-study-table/p/itme98b934586516?pid=OSTHM7P4PPMNWKHW&lid=LSTOSTHM7P4PPMNWKHWRFF8WO&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjEwMDAifQ==
+          - generic [ref=e688]:
+            - img "Image" [ref=e691]
+            - generic [ref=e694]: Value 365
+          - generic [ref=e699]:
+            - generic [ref=e700]: Truvex
+            - generic [ref=e701]: Engineered Wood Study Table
+          - generic [ref=e702]:
+            - generic [ref=e703]: ₹1,999
+            - generic [ref=e704]: ₹1,000
+          - generic [ref=e708]: ₹950 with Bank offer
+        - link "Image Value 365 wavixsports Men Graphic Print Round Neck Polyester Red T-Shirt ₹899 ₹416" [ref=e720] [cursor=pointer]:
+          - /url: /wavixsports-graphic-print-men-round-neck-red-t-shirt/p/itm69b6ed71c44f9?pid=TSHHPF99HZPZJPHG&lid=LSTTSHHPF99HZPZJPHGEF4LOX&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjQxNiJ9
+          - generic [ref=e721]:
+            - img "Image" [ref=e724]
+            - generic [ref=e727]: Value 365
+          - generic [ref=e732]:
+            - generic [ref=e733]: wavixsports
+            - generic [ref=e734]: Men Graphic Print Round Neck Polyester Red T-Shirt
+          - generic [ref=e735]:
+            - generic [ref=e736]: ₹899
+            - generic [ref=e737]: ₹416
+      - generic [ref=e741]:
+        - 'link "Image Value 365 4.7 (3) SALINA Modern/Romance Option: Forever Bond Premium Series Analog Watch - For Men & Women LX-RS-COUPLE-252 ₹3,499 ₹957 ₹909 with Bank offer" [ref=e753] [cursor=pointer]':
+          - /url: /salina-imperial-quartz-duo-modern-romance-option-forever-bond-premium-series-analog-watch-men-women/p/itm5e317c722d37c?pid=WATHNHAVEZ4NF2YF&lid=LSTWATHNHAVEZ4NF2YFIOLEYB&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6Ijk1NyJ9
+          - generic [ref=e754]:
+            - img "Image" [ref=e757]
+            - generic [ref=e760]: Value 365
+          - generic [ref=e766]:
+            - generic [ref=e767]: "4.7"
+            - generic [ref=e770]: (3)
+          - generic [ref=e771]:
+            - generic [ref=e772]: SALINA
+            - generic [ref=e773]: "Modern/Romance Option: Forever Bond Premium Series Analog Watch - For Men & Women LX-RS-COUPLE-252"
+          - generic [ref=e774]:
+            - generic [ref=e775]: ₹3,499
+            - generic [ref=e776]: ₹957
+          - generic [ref=e780]: ₹909 with Bank offer
+        - link "Value 365 CoperX Unisex Travelling Waist bag Unisex Waist bag , travelling bag , hiking bag ₹1,999 ₹280 ₹266 with Bank offer" [ref=e792] [cursor=pointer]:
+          - /url: /coperx-unisex-travelling-waist-bag-hiking/p/itm0cbb65a1f3648?pid=WSBHNP75UR99TA5C&lid=LSTWSBHNP75UR99TA5CBCLLKN&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjIiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjI4MCJ9
+          - generic [ref=e793]: Value 365
+          - generic [ref=e801]: CoperX Unisex Travelling Waist bag Unisex Waist bag , travelling bag , hiking bag
+          - generic [ref=e803]:
+            - generic [ref=e804]: ₹1,999
+            - generic [ref=e805]: ₹280
+          - generic [ref=e807]: ₹266 with Bank offer
+        - link "Image Value 365 4 (176) Fashionistas Glass Beads Bracelet ₹549 ₹65" [ref=e819] [cursor=pointer]:
+          - /url: /fashionistas-glass-beads-bracelet/p/itmb233788578f97?pid=BBAHGP3BFGKQZJYU&lid=LSTBBAHGP3BFGKQZJYUEUN6RH&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjY1In0=
+          - generic [ref=e820]:
+            - img "Image" [ref=e823]
+            - generic [ref=e826]: Value 365
+          - generic [ref=e832]:
+            - generic [ref=e833]: "4"
+            - generic [ref=e836]: (176)
+          - generic [ref=e837]:
+            - generic [ref=e838]: Fashionistas
+            - generic [ref=e839]: Glass Beads Bracelet
+          - generic [ref=e840]:
+            - generic [ref=e841]: ₹549
+            - generic [ref=e842]: ₹65
+        - link "4.4 (1,225) Titan Raga White Dial Gold Stainless Steel Strap Analog Watch - For Women NT1802SM02,1614NP01,1802SM02,NU1802SM02,NU197YM04 ₹6,885 ₹2,767 ₹2,545 with Bank offer" [ref=e857] [cursor=pointer]:
+          - /url: /titan-np197ym04-raga-white-dial-gold-stainless-steel-strap-analog-watch-women/p/itm20faaa096fda2?pid=WATDG2GAHDT9DME5&lid=LSTWATDG2GAHDT9DME5OTPI5Q&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjMiLCJwcnB0IjoiaHAiLCJtaWQiOiJjb250aW51dW0vaHAifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjI3NjcifQ==
+          - generic [ref=e863]:
+            - generic [ref=e864]: "4.4"
+            - generic [ref=e867]: (1,225)
+          - generic [ref=e868]:
+            - generic [ref=e869]: Titan
+            - generic [ref=e870]: Raga White Dial Gold Stainless Steel Strap Analog Watch - For Women NT1802SM02,1614NP01,1802SM02,NU1802SM02,NU197YM04
+          - generic [ref=e871]:
+            - generic [ref=e872]: ₹6,885
+            - generic [ref=e873]: ₹2,767
+          - generic [ref=e874]: ₹2,545 with Bank offer
+      - generic [ref=e876]: Hang on, loading content
+      - generic [ref=e890]:
+        - generic [ref=e891]: Flipkart - Your go-to place for Online Shopping
+        - generic [ref=e892]: +
+      - contentinfo [ref=e893]:
+        - generic [ref=e895]:
+          - generic [ref=e896]:
+            - generic [ref=e897]:
+              - generic [ref=e898]: ABOUT
+              - link "Contact Us" [ref=e899] [cursor=pointer]:
+                - /url: /helpcentre?otracker=footer_navlinks
+              - link "About Us" [ref=e900] [cursor=pointer]:
+                - /url: https://corporate.flipkart.net/corporate-home
+              - link "Careers" [ref=e901] [cursor=pointer]:
+                - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+              - link "Flipkart Stories" [ref=e902] [cursor=pointer]:
+                - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+              - link "Press" [ref=e903] [cursor=pointer]:
+                - /url: http://stories.flipkart.com/category/top-stories/news/
+              - link "Corporate Information" [ref=e904] [cursor=pointer]:
+                - /url: /corporate-information
+            - generic [ref=e905]:
+              - generic [ref=e906]: GROUP COMPANIES
+              - link "Myntra" [ref=e907] [cursor=pointer]:
+                - /url: https://www.myntra.com/
+              - link "Cleartrip" [ref=e908] [cursor=pointer]:
+                - /url: https://www.cleartrip.com/
+              - link "Shopsy" [ref=e909] [cursor=pointer]:
+                - /url: https://www.shopsy.in
+            - generic [ref=e910]:
+              - generic [ref=e911]: HELP
+              - link "Payments" [ref=e912] [cursor=pointer]:
+                - /url: /pages/payments
+              - link "Shipping" [ref=e913] [cursor=pointer]:
+                - /url: /pages/shipping
+              - link "Cancellation & Returns" [ref=e914] [cursor=pointer]:
+                - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+              - link "FAQ" [ref=e915] [cursor=pointer]:
+                - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+            - generic [ref=e916]:
+              - generic [ref=e917]: CONSUMER POLICY
+              - link "Cancellation & Returns" [ref=e918] [cursor=pointer]:
+                - /url: /pages/returnpolicy?otracker=footer_navlinks
+              - link "Terms Of Use" [ref=e919] [cursor=pointer]:
+                - /url: /pages/terms?otracker=footer_navlinks
+              - link "Security" [ref=e920] [cursor=pointer]:
+                - /url: /pages/paymentsecurity?otracker=footer_navlinks
+              - link "Privacy" [ref=e921] [cursor=pointer]:
+                - /url: /pages/privacypolicy?otracker=footer_navlinks
+              - link "Sitemap" [ref=e922] [cursor=pointer]:
+                - /url: /sitemap?otracker=footer_navlinks
+              - link "Grievance Redressal" [ref=e923] [cursor=pointer]:
+                - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+              - link "EPR Compliance" [ref=e924] [cursor=pointer]:
+                - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+              - link "FSSAI Food Safety Connect App" [ref=e925] [cursor=pointer]:
+                - /url: https://fssai.gov.in/cms/food-safety-connect.php
+              - link "Dark Pattern Self-Audit Certification" [ref=e926] [cursor=pointer]:
+                - /url: https://static-assets-web.flixcart.com/apex-static/pdfs/declaration-fkn-dark-pattern-guidelines-4-1.pdf
+            - generic [ref=e927]:
+              - generic [ref=e928]: "Mail Us:"
+              - generic [ref=e929]:
+                - paragraph [ref=e930]: Flipkart Internet Private Limited,
+                - paragraph [ref=e931]: Buildings Alyssa, Begonia &
+                - paragraph [ref=e932]: Clove Embassy Tech Village,
+                - paragraph [ref=e933]: Outer Ring Road, Devarabeesanahalli Village,
+                - paragraph [ref=e934]: Bengaluru, 560103,
+                - paragraph [ref=e935]: Karnataka, India
+              - generic [ref=e936]: "Social:"
+              - generic [ref=e937]:
+                - link "Facebook" [ref=e939] [cursor=pointer]:
+                  - /url: https://www.facebook.com/flipkart
+                  - img "Facebook" [ref=e940]
+                - link "Twitter" [ref=e942] [cursor=pointer]:
+                  - /url: https://www.twitter.com/flipkart
+                  - img "Twitter" [ref=e943]
+                - link "YouTube" [ref=e945] [cursor=pointer]:
+                  - /url: https://www.youtube.com/flipkart
+                  - img "YouTube" [ref=e946]
+                - link "Instagram" [ref=e948] [cursor=pointer]:
+                  - /url: https://www.instagram.com/flipkart
+                  - img "Instagram" [ref=e949]
+            - generic [ref=e950]:
+              - generic [ref=e951]: "Registered Office Address:"
+              - generic [ref=e952]:
+                - paragraph [ref=e953]: Flipkart Internet Private Limited,
+                - paragraph [ref=e954]: Buildings Alyssa, Begonia &
+                - paragraph [ref=e955]: Clove Embassy Tech Village,
+                - paragraph [ref=e956]: Outer Ring Road, Devarabeesanahalli Village,
+                - paragraph [ref=e957]: Bengaluru, 560103,
+                - paragraph [ref=e958]: Karnataka, India
+                - paragraph [ref=e959]: "CIN : U51109KA2012PTC066107"
+                - paragraph
+                - paragraph [ref=e960]:
+                  - text: "Telephone:"
+                  - link "044-45614700" [ref=e961] [cursor=pointer]:
+                    - /url: tel:044-45614700
+                  - text: /
+                  - link "044-67415800" [ref=e962] [cursor=pointer]:
+                    - /url: tel:044-67415800
+          - generic [ref=e963]:
+            - generic [ref=e964]:
+              - img "Become a Seller" [ref=e965]
+              - link "Become a Seller" [ref=e966] [cursor=pointer]:
+                - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+            - generic [ref=e967]:
+              - img "Advertise" [ref=e968]
+              - generic "Advertise" [ref=e969]
+            - generic [ref=e970]:
+              - img "Gift Cards" [ref=e971]
+              - link "Gift Cards" [ref=e972] [cursor=pointer]:
+                - /url: /the-gift-card-store?otracker=footer_navlinks
+            - generic [ref=e973]:
+              - img "Help Center" [ref=e974]
+              - link "Help Center" [ref=e975] [cursor=pointer]:
+                - /url: /helpcentre?otracker=footer_navlinks
+            - generic [ref=e976]: © 2007-2026 Flipkart.com
+            - img "Payment methods"
+  - contentinfo

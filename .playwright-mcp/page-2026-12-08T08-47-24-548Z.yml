@@ -1,0 +1,135 @@
+- generic [ref=f3e3]:
+  - generic [ref=f3e7]:
+    - generic [ref=f3e9]:
+      - link [ref=f3e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=f3e11]
+      - link "Explore Plus" [ref=f3e12] [cursor=pointer]:
+        - /url: /plus
+    - generic [ref=f3e16]:
+      - textbox "Search for products, brands and more" [ref=f3e18]: "!@#$%^&*"
+      - button [ref=f3e19] [cursor=pointer]
+    - link "Login" [ref=f3e28] [cursor=pointer]:
+      - /url: /login?ret=%2Fsearch%3Fq%3D%2521%2540%2523%2524%2525%255E%2526*%26otracker%3Dsearch%26otracker1%3Dsearch%26marketplace%3DFLIPKART%26as-show%3Doff%26as%3Doff
+    - link "Become a Seller" [ref=f3e39] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+    - generic [ref=f3e41]: More
+    - link "Cart" [ref=f3e51] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+  - generic [ref=f3e59]:
+    - generic [ref=f3e60] [cursor=pointer]: Electronics
+    - generic [ref=f3e63] [cursor=pointer]: TVs & Appliances
+    - generic [ref=f3e66] [cursor=pointer]: Men
+    - generic [ref=f3e69] [cursor=pointer]: Women
+    - generic [ref=f3e72] [cursor=pointer]: Baby & Kids
+    - generic [ref=f3e75] [cursor=pointer]: Home & Furniture
+    - generic [ref=f3e78] [cursor=pointer]: Sports, Books & More
+    - link "Flights" [ref=f3e81] [cursor=pointer]:
+      - /url: /travel/flights?otracker=nmenu_Flights
+    - link "Offer Zone" [ref=f3e82] [cursor=pointer]:
+      - /url: /offers-list/top-deals?screen=dynamic&pk=themeViews%3DDT-OMU-A2%3ADT-OMU~widgetType%3DdealCard~contentType%3Dneo&otracker=nmenu_offer-zone
+    - link "Grocery" [ref=f3e83] [cursor=pointer]:
+      - /url: /grocery-supermart-store?marketplace=GROCERY&otracker=nmenu_Grocery
+  - generic [ref=f3e1405]:
+    - generic [ref=f3e1407]: Sorry, no results found!
+    - generic [ref=f3e1408]: Please check your spelling or search again with a different word
+  - contentinfo [ref=f3e1312]:
+    - generic [ref=f3e1314]:
+      - generic [ref=f3e1315]:
+        - generic [ref=f3e1316]:
+          - generic [ref=f3e1317]: ABOUT
+          - link "Contact Us" [ref=f3e1318] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+          - link "About Us" [ref=f3e1319] [cursor=pointer]:
+            - /url: https://corporate.flipkart.net/corporate-home
+          - link "Careers" [ref=f3e1320] [cursor=pointer]:
+            - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+          - link "Flipkart Stories" [ref=f3e1321] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+          - link "Press" [ref=f3e1322] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/category/top-stories/news/
+          - link "Corporate Information" [ref=f3e1323] [cursor=pointer]:
+            - /url: /corporate-information
+        - generic [ref=f3e1324]:
+          - generic [ref=f3e1325]: GROUP COMPANIES
+          - link "Myntra" [ref=f3e1326] [cursor=pointer]:
+            - /url: https://www.myntra.com/
+          - link "Cleartrip" [ref=f3e1327] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Shopsy" [ref=f3e1328] [cursor=pointer]:
+            - /url: https://www.shopsy.in/
+        - generic [ref=f3e1329]:
+          - generic [ref=f3e1330]: HELP
+          - link "Payments" [ref=f3e1331] [cursor=pointer]:
+            - /url: /pages/payments
+          - link "Shipping" [ref=f3e1332] [cursor=pointer]:
+            - /url: /pages/shipping
+          - link "Cancellation & Returns" [ref=f3e1333] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+          - link "FAQ" [ref=f3e1334] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+        - generic [ref=f3e1335]:
+          - generic [ref=f3e1336]: CONSUMER POLICY
+          - link "Cancellation & Returns" [ref=f3e1337] [cursor=pointer]:
+            - /url: /pages/returnpolicy?otracker=footer_navlinks
+          - link "Terms Of Use" [ref=f3e1338] [cursor=pointer]:
+            - /url: /pages/terms?otracker=footer_navlinks
+          - link "Security" [ref=f3e1339] [cursor=pointer]:
+            - /url: /pages/paymentsecurity?otracker=footer_navlinks
+          - link "Privacy" [ref=f3e1340] [cursor=pointer]:
+            - /url: /pages/privacypolicy?otracker=footer_navlinks
+          - link "Sitemap" [ref=f3e1341] [cursor=pointer]:
+            - /url: /sitemap?otracker=footer_navlinks
+          - link "Grievance Redressal" [ref=f3e1342] [cursor=pointer]:
+            - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+          - link "EPR Compliance" [ref=f3e1343] [cursor=pointer]:
+            - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+          - link "FSSAI Food Safety Connect App" [ref=f3e1344] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+          - link "Dark Pattern Self-Audit Certification" [ref=f3e1345] [cursor=pointer]:
+            - /url: https://static-assets-web.flixcart.com/apex-static/pdfs/declaration-fkn-dark-pattern-guidelines-4-1.pdf
+        - generic [ref=f3e1347]:
+          - generic [ref=f3e1348]: "Mail Us:"
+          - generic [ref=f3e1351]:
+            - paragraph [ref=f3e1352]: Flipkart Internet Private Limited,
+            - paragraph [ref=f3e1353]: Buildings Alyssa, Begonia &
+            - paragraph [ref=f3e1354]: Clove Embassy Tech Village,
+            - paragraph [ref=f3e1355]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=f3e1356]: Bengaluru, 560103,
+            - paragraph [ref=f3e1357]: Karnataka, India
+          - generic [ref=f3e1358]: Social
+          - generic [ref=f3e1359]:
+            - link [ref=f3e1361] [cursor=pointer]:
+              - /url: https://www.facebook.com/flipkart
+            - link [ref=f3e1364] [cursor=pointer]:
+              - /url: https://www.twitter.com/flipkart
+            - link [ref=f3e1367] [cursor=pointer]:
+              - /url: https://www.youtube.com/flipkart
+            - link [ref=f3e1370] [cursor=pointer]:
+              - /url: https://www.instagram.com/flipkart
+        - generic [ref=f3e1373]:
+          - generic [ref=f3e1374]: "Registered Office Address:"
+          - generic [ref=f3e1377]:
+            - paragraph [ref=f3e1378]: Flipkart Internet Private Limited,
+            - paragraph [ref=f3e1379]: Buildings Alyssa, Begonia &
+            - paragraph [ref=f3e1380]: Clove Embassy Tech Village,
+            - paragraph [ref=f3e1381]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=f3e1382]: Bengaluru, 560103,
+            - paragraph [ref=f3e1383]: Karnataka, India
+            - paragraph [ref=f3e1384]: "CIN : U51109KA2012PTC066107"
+            - paragraph [ref=f3e1385]:
+              - text: "Telephone:"
+              - link "044-45614700" [ref=f3e1386] [cursor=pointer]:
+                - /url: tel:044-45614700
+              - text: /
+              - link "044-67415800" [ref=f3e1387] [cursor=pointer]:
+                - /url: tel:044-67415800
+      - generic [ref=f3e1389]:
+        - link "Become a Seller" [ref=f3e1392] [cursor=pointer]:
+          - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+        - generic [ref=f3e1393]: Advertise
+        - link "Gift Cards" [ref=f3e1397] [cursor=pointer]:
+          - /url: /the-gift-card-store?otracker=footer_navlinks
+        - link "Help Center" [ref=f3e1400] [cursor=pointer]:
+          - /url: /helpcentre?otracker=footer_navlinks
+        - generic [ref=f3e1401]: © 2007-2026 Flipkart.com
