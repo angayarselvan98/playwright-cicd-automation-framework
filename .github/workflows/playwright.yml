@@ -1,4 +1,5 @@
 name: Playwright Tests
+
 on:
   workflow_dispatch:
     inputs:
@@ -6,15 +7,23 @@ on:
         description: 'Browser to run tests on'
         type: choice
         options:
-          - 'chromium'
-          - 'firefox'
-        default: 'chromium'
+          - chromium
+          - firefox
+        default: chromium
+
+      execution_mode:
+        description: 'Select execution mode'
+        type: choice
+        options:
+          - headless
+          - headed
+        default: headless
 
   push:
-    branches: [ main, master ]
+    branches: [main, master]
+
   pull_request:
-    branches: [ main, master ]
-  
+    branches: [main, master]
     paths:
       - 'tests/**'
       - 'src/**'
@@ -22,25 +31,43 @@ on:
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/**'
-    
-  
+
 jobs:
   test:
     timeout-minutes: 60
     runs-on: ubuntu-latest
+
     steps:
     - uses: actions/checkout@v4
+
     - uses: actions/setup-node@v4
       with:
         node-version: lts/*
+
     - name: Install dependencies
       run: npm ci
+
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
+
     - name: Execute selected tests
       env:
-        TEST_BROWSER: ${{ inputs.browser }}
-      run: npx playwright test --project="$TEST_BROWSER"
+        TEST_BROWSER: ${{ inputs.browser || 'chromium' }}
+        EXECUTION_MODE: ${{ inputs.execution_mode || 'headless' }}
+      run: |
+        if [ "$EXECUTION_MODE" = "headed" ]; then
+          xvfb-run -a npx playwright test --project="$TEST_BROWSER" --headed
+        else
+          npx playwright test --project="$TEST_BROWSER"
+        fi
+    - name: Success message
+      if: success()
+      run: echo "All tests passed - Checking for conditional run"
+
+    - name: Success message
+      if: failure()
+      run: echo "Some tests failed - Checking for conditional run"
+
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:

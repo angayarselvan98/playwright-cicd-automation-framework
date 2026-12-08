@@ -1,0 +1,1117 @@
+- generic [ref=f3e3]:
+  - generic [ref=f3e7]:
+    - generic [ref=f3e9]:
+      - link [ref=f3e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=f3e11]
+      - link "Explore Plus" [ref=f3e12] [cursor=pointer]:
+        - /url: /plus
+    - generic [ref=f3e16]:
+      - textbox "Search for products, brands and more" [ref=f3e18]: apple
+      - button [ref=f3e19] [cursor=pointer]
+    - link "Login" [ref=f3e28] [cursor=pointer]:
+      - /url: /login?ret=%2Fsearch%3Fq%3Dapple%26otracker%3Dsearch%26otracker1%3Dsearch%26marketplace%3DFLIPKART%26as-show%3Don%26as%3Doff
+    - link "Become a Seller" [ref=f3e30] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+    - generic [ref=f3e32]: More
+    - link "Cart" [ref=f3e42] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+  - generic [ref=f3e50]:
+    - generic [ref=f3e51] [cursor=pointer]: Electronics
+    - generic [ref=f3e54] [cursor=pointer]: TVs & Appliances
+    - generic [ref=f3e57] [cursor=pointer]: Men
+    - generic [ref=f3e60] [cursor=pointer]: Women
+    - generic [ref=f3e63] [cursor=pointer]: Baby & Kids
+    - generic [ref=f3e66] [cursor=pointer]: Home & Furniture
+    - generic [ref=f3e69] [cursor=pointer]: Sports, Books & More
+    - link "Flights" [ref=f3e72] [cursor=pointer]:
+      - /url: /travel/flights?otracker=nmenu_Flights
+    - link "Offer Zone" [ref=f3e73] [cursor=pointer]:
+      - /url: /offers-list/top-deals?screen=dynamic&pk=themeViews%3DDT-OMU-A2%3ADT-OMU~widgetType%3DdealCard~contentType%3Dneo&otracker=nmenu_offer-zone
+    - link "Grocery" [ref=f3e74] [cursor=pointer]:
+      - /url: /grocery-supermart-store?marketplace=GROCERY&otracker=nmenu_Grocery
+  - generic [ref=f3e75]:
+    - generic [ref=f3e76]:
+      - generic [ref=f3e78]:
+        - generic [ref=f3e80]:
+          - generic [ref=f3e81]: Filters
+          - generic [ref=f3e85]:
+            - generic [ref=f3e86]: CATEGORIES
+            - generic [ref=f3e88]:
+              - img [ref=f3e90] [cursor=pointer]
+              - link "Mobiles & Accessories" [ref=f3e92] [cursor=pointer]:
+                - /url: /mobiles-accessories/pr?sid=tyy&q=apple&otracker=categorytree
+            - generic [ref=f3e94]:
+              - img [ref=f3e96] [cursor=pointer]
+              - link "Mobiles" [ref=f3e98] [cursor=pointer]:
+                - /url: /mobiles/pr?sid=tyy,4io&q=apple&otracker=categorytree
+          - generic [ref=f3e99]:
+            - generic [ref=f3e100] [cursor=pointer]: Discount
+            - generic [ref=f3e105]:
+              - generic "20% or more" [ref=f3e106] [cursor=pointer]
+              - generic "10% or more" [ref=f3e111] [cursor=pointer]
+              - generic "50% or more" [ref=f3e116] [cursor=pointer]
+              - generic "40% or more" [ref=f3e121] [cursor=pointer]
+              - generic "30% or more" [ref=f3e126] [cursor=pointer]
+          - generic [ref=f3e131]: Network Type
+          - generic [ref=f3e136]: Internal Storage
+          - generic [ref=f3e141]:
+            - generic [ref=f3e142] [cursor=pointer]: Ram
+            - generic [ref=f3e147]:
+              - generic "1 GB and Below" [ref=f3e148] [cursor=pointer]
+              - generic "2 GB" [ref=f3e153] [cursor=pointer]
+          - generic [ref=f3e158]:
+            - generic [ref=f3e159]: Price
+            - generic [ref=f3e166]:
+              - generic [ref=f3e167] [cursor=pointer]
+              - generic [ref=f3e174]:
+                - generic [ref=f3e175]: .
+                - generic [ref=f3e176]: .
+                - generic [ref=f3e177]: .
+                - generic [ref=f3e178]: .
+                - generic [ref=f3e179]: .
+                - generic: .
+            - generic [ref=f3e180]:
+              - combobox [ref=f3e182]:
+                - option "Min" [selected]
+                - option "₹10000"
+                - option "₹15000"
+                - option "₹20000"
+                - option "₹30000"
+              - generic [ref=f3e183]: to
+              - combobox [ref=f3e185]:
+                - option "₹10000"
+                - option "₹15000"
+                - option "₹20000"
+                - option "₹30000"
+                - option "₹30000+" [selected]
+          - generic [ref=f3e186]: Battery Capacity
+          - generic [ref=f3e191]:
+            - generic [ref=f3e192] [cursor=pointer]: Brand
+            - generic [ref=f3e197]:
+              - generic "Apple" [ref=f3e198] [cursor=pointer]
+              - generic "Infinix" [ref=f3e203] [cursor=pointer]
+          - generic [ref=f3e208]: Processor Brand
+          - generic [ref=f3e213]: Screen Size
+          - generic [ref=f3e218]: Operating System
+          - generic [ref=f3e223]: Type
+          - generic [ref=f3e228]: Speciality
+          - generic [ref=f3e233]: Clock Speed
+          - generic [ref=f3e238]: Sim Type
+          - generic [ref=f3e243]: Resolution Type
+          - generic [ref=f3e248]:
+            - generic [ref=f3e249] [cursor=pointer]
+            - generic [ref=f3e254]: "?"
+          - generic [ref=f3e256]: Number of Cores
+          - generic [ref=f3e261]: Primary Camera
+          - generic [ref=f3e266]: Delivery in 1 day
+          - generic [ref=f3e271]: Customer Ratings
+          - generic [ref=f3e276]: Country Of Origin
+          - generic [ref=f3e281]:
+            - generic [ref=f3e282] [cursor=pointer]: Offers
+            - generic [ref=f3e287]:
+              - generic "Buy More, Save More" [ref=f3e288] [cursor=pointer]
+              - generic "Special Price" [ref=f3e293] [cursor=pointer]
+          - generic [ref=f3e298]: Features
+          - generic [ref=f3e303]: Secondary Camera
+          - generic [ref=f3e308]: GST Invoice Available
+          - generic [ref=f3e313]: Availability
+        - link "Need help? Help me decide Buying Guide" [ref=f3e319] [cursor=pointer]:
+          - /url: /buying-guide/mobiles?sid=tyy,4io&otracker=bg_from_browse_lhs
+          - generic [ref=f3e320]: Need help?
+          - generic [ref=f3e321]: Help me decide
+          - img "Buying Guide" [ref=f3e324]
+      - generic [ref=f3e325]:
+        - generic [ref=f3e328]:
+          - generic [ref=f3e329]:
+            - link "Home" [ref=f3e331] [cursor=pointer]:
+              - /url: /
+            - link "Mobiles & Accessories" [ref=f3e335] [cursor=pointer]:
+              - /url: /mobiles-accessories/pr?sid=tyy&marketplace=FLIPKART
+            - link "Mobiles" [ref=f3e339] [cursor=pointer]:
+              - /url: /mobiles/pr?sid=tyy,4io&marketplace=FLIPKART
+          - generic [ref=f3e340]: Showing 1 – 24 of 430 results for "apple"
+          - generic [ref=f3e341]:
+            - generic [ref=f3e342]: Sort By
+            - generic [ref=f3e343]: Relevance
+            - generic [ref=f3e344] [cursor=pointer]: Popularity
+            - generic [ref=f3e345] [cursor=pointer]: Price -- Low to High
+            - generic [ref=f3e346] [cursor=pointer]: Price -- High to Low
+            - generic [ref=f3e347] [cursor=pointer]: Newest First
+        - link "Apple iPhone 17 (Mist Blue, 256 GB) Add to Compare Apple iPhone 17 (Mist Blue, 256 GB) 4.6 52,544 Ratings & 3,604 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹93,100 ₹99,900 6% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e352] [cursor=pointer]:
+          - /url: /apple-iphone-17-mist-blue-256-gb/p/itmfd8c16e287599?pid=MOBHQV9YNVS7PXHH&lid=LSTMOBHQV9YNVS7PXHHYQWZJ4&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_1&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YNVS7PXHH.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e353]:
+            - img "Apple iPhone 17 (Mist Blue, 256 GB)" [ref=f3e357]
+            - generic [ref=f3e358]: Add to Compare
+          - generic [ref=f3e368]:
+            - generic [ref=f3e369]:
+              - generic [ref=f3e370]: Apple iPhone 17 (Mist Blue, 256 GB)
+              - generic [ref=f3e371]:
+                - generic [ref=f3e372]: "4.6"
+                - generic [ref=f3e375]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e378]:
+                - listitem [ref=f3e379]: • 256 GB ROM
+                - listitem [ref=f3e380]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e381]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e382]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e383]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e384]:
+              - generic [ref=f3e386]:
+                - generic [ref=f3e387]: ₹93,100
+                - generic [ref=f3e388]: ₹99,900
+                - generic [ref=f3e389]: 6% off
+              - generic [ref=f3e393]:
+                - generic [ref=f3e394]: Upto
+                - generic [ref=f3e395]: ₹70,150
+                - generic [ref=f3e396]: Off on Exchange
+              - generic [ref=f3e397]: Bank Offer
+        - link "Bestseller Apple iPhone 17 (Black, 256 GB) Add to Compare Apple iPhone 17 (Black, 256 GB) 4.6 52,544 Ratings & 3,604 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹93,100 ₹99,900 6% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e404] [cursor=pointer]:
+          - /url: /apple-iphone-17-black-256-gb/p/itmc61b40459dd98?pid=MOBHQV9YCUG4ZQZK&lid=LSTMOBHQV9YCUG4ZQZKUTWGGY&marketplace=FLIPKART&q=apple&store=tyy%2F4io&spotlightTagId=default_BestsellerId_tyy%2F4io&srno=s_1_2&otracker=search&otracker1=search&fm=Search&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YCUG4ZQZK.SEARCH&ppt=sp&ppn=sp&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic: Bestseller
+          - generic [ref=f3e406]:
+            - img "Apple iPhone 17 (Black, 256 GB)" [ref=f3e410]
+            - generic [ref=f3e411]: Add to Compare
+          - generic [ref=f3e421]:
+            - generic [ref=f3e422]:
+              - generic [ref=f3e423]: Apple iPhone 17 (Black, 256 GB)
+              - generic [ref=f3e424]:
+                - generic [ref=f3e425]: "4.6"
+                - generic [ref=f3e428]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e431]:
+                - listitem [ref=f3e432]: • 256 GB ROM
+                - listitem [ref=f3e433]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e434]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e435]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e436]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e437]:
+              - generic [ref=f3e439]:
+                - generic [ref=f3e440]: ₹93,100
+                - generic [ref=f3e441]: ₹99,900
+                - generic [ref=f3e442]: 6% off
+              - generic [ref=f3e446]:
+                - generic [ref=f3e447]: Upto
+                - generic [ref=f3e448]: ₹70,150
+                - generic [ref=f3e449]: Off on Exchange
+              - generic [ref=f3e450]: Bank Offer
+        - link "Apple iPhone 15 (Blue, 128 GB) Add to Compare Apple iPhone 15 (Blue, 128 GB) 4.6 2,50,567 Ratings & 10,731 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹67,999 ₹74,900 9% off Lowest Price Live Upto ₹46,750 Off on Exchange" [ref=f3e457] [cursor=pointer]:
+          - /url: /apple-iphone-15-blue-128-gb/p/itm387c20f1f5347?pid=MOBHQV9YZGYG64U7&lid=LSTMOBHQV9YZGYG64U7WLKZD8&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_3&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YZGYG64U7.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e458]:
+            - img "Apple iPhone 15 (Blue, 128 GB)" [ref=f3e462]
+            - generic [ref=f3e463]: Add to Compare
+          - generic [ref=f3e473]:
+            - generic [ref=f3e474]:
+              - generic [ref=f3e475]: Apple iPhone 15 (Blue, 128 GB)
+              - generic [ref=f3e476]:
+                - generic [ref=f3e477]: "4.6"
+                - generic [ref=f3e480]: 2,50,567 Ratings & 10,731 Reviews
+              - list [ref=f3e483]:
+                - listitem [ref=f3e484]: • 128 GB ROM
+                - listitem [ref=f3e485]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=f3e486]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=f3e487]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=f3e488]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=f3e489]:
+              - generic [ref=f3e491]:
+                - generic [ref=f3e492]: ₹67,999
+                - generic [ref=f3e493]: ₹74,900
+                - generic [ref=f3e494]: 9% off
+              - generic [ref=f3e497]: Lowest Price Live
+              - generic [ref=f3e501]:
+                - generic [ref=f3e502]: Upto
+                - generic [ref=f3e503]: ₹46,750
+                - generic [ref=f3e504]: Off on Exchange
+        - link "Apple iPhone 17 (Lavender, 256 GB) Add to Compare Apple iPhone 17 (Lavender, 256 GB) 4.6 52,544 Ratings & 3,604 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹93,100 ₹99,900 6% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e509] [cursor=pointer]:
+          - /url: /apple-iphone-17-lavender-256-gb/p/itm5c650337c09ee?pid=MOBHQV9YDG7CGRAM&lid=LSTMOBHQV9YDG7CGRAMOQWOKL&marketplace=FLIPKART&q=apple&store=tyy%2F4io&spotlightTagId=default_BestsellerId_tyy%2F4io&srno=s_1_4&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YDG7CGRAM.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e510]:
+            - img "Apple iPhone 17 (Lavender, 256 GB)" [ref=f3e514]
+            - generic [ref=f3e515]: Add to Compare
+          - generic [ref=f3e525]:
+            - generic [ref=f3e526]:
+              - generic [ref=f3e527]: Apple iPhone 17 (Lavender, 256 GB)
+              - generic [ref=f3e528]:
+                - generic [ref=f3e529]: "4.6"
+                - generic [ref=f3e532]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e535]:
+                - listitem [ref=f3e536]: • 256 GB ROM
+                - listitem [ref=f3e537]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e538]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e539]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e540]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e541]:
+              - generic [ref=f3e543]:
+                - generic [ref=f3e544]: ₹93,100
+                - generic [ref=f3e545]: ₹99,900
+                - generic [ref=f3e546]: 6% off
+              - generic [ref=f3e550]:
+                - generic [ref=f3e551]: Upto
+                - generic [ref=f3e552]: ₹70,150
+                - generic [ref=f3e553]: Off on Exchange
+              - generic [ref=f3e554]: Bank Offer
+        - link "Apple iPhone 17 (Sage, 256 GB) Add to Compare Apple iPhone 17 (Sage, 256 GB) 4.6 52,544 Ratings & 3,604 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹93,100 ₹99,900 6% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e561] [cursor=pointer]:
+          - /url: /apple-iphone-17-sage-256-gb/p/itm410e85a5f1745?pid=MOBHQV9YZPQXFFGM&lid=LSTMOBHQV9YZPQXFFGMNN24WH&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_5&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YZPQXFFGM.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e562]:
+            - img "Apple iPhone 17 (Sage, 256 GB)" [ref=f3e566]
+            - generic [ref=f3e567]: Add to Compare
+          - generic [ref=f3e577]:
+            - generic [ref=f3e578]:
+              - generic [ref=f3e579]: Apple iPhone 17 (Sage, 256 GB)
+              - generic [ref=f3e580]:
+                - generic [ref=f3e581]: "4.6"
+                - generic [ref=f3e584]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e587]:
+                - listitem [ref=f3e588]: • 256 GB ROM
+                - listitem [ref=f3e589]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e590]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e591]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e592]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e593]:
+              - generic [ref=f3e595]:
+                - generic [ref=f3e596]: ₹93,100
+                - generic [ref=f3e597]: ₹99,900
+                - generic [ref=f3e598]: 6% off
+              - generic [ref=f3e602]:
+                - generic [ref=f3e603]: Upto
+                - generic [ref=f3e604]: ₹70,150
+                - generic [ref=f3e605]: Off on Exchange
+              - generic [ref=f3e606]: Bank Offer
+        - link "Apple iPhone 17 (White, 256 GB) Add to Compare Apple iPhone 17 (White, 256 GB) 4.6 52,544 Ratings & 3,604 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹93,100 ₹99,900 6% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e613] [cursor=pointer]:
+          - /url: /apple-iphone-17-white-256-gb/p/itm68ad8410784c7?pid=MOBHQV9YAZYYWY8A&lid=LSTMOBHQV9YAZYYWY8A6D2THC&marketplace=FLIPKART&q=apple&store=tyy%2F4io&spotlightTagId=default_BestsellerId_tyy%2F4io&srno=s_1_6&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YAZYYWY8A.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e614]:
+            - img "Apple iPhone 17 (White, 256 GB)" [ref=f3e618]
+            - generic [ref=f3e619]: Add to Compare
+          - generic [ref=f3e629]:
+            - generic [ref=f3e630]:
+              - generic [ref=f3e631]: Apple iPhone 17 (White, 256 GB)
+              - generic [ref=f3e632]:
+                - generic [ref=f3e633]: "4.6"
+                - generic [ref=f3e636]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e639]:
+                - listitem [ref=f3e640]: • 256 GB ROM
+                - listitem [ref=f3e641]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e642]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e643]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e644]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e645]:
+              - generic [ref=f3e647]:
+                - generic [ref=f3e648]: ₹93,100
+                - generic [ref=f3e649]: ₹99,900
+                - generic [ref=f3e650]: 6% off
+              - generic [ref=f3e654]:
+                - generic [ref=f3e655]: Upto
+                - generic [ref=f3e656]: ₹70,150
+                - generic [ref=f3e657]: Off on Exchange
+              - generic [ref=f3e658]: Bank Offer
+        - link "Apple iPhone 15 (Black, 128 GB) Add to Compare Apple iPhone 15 (Black, 128 GB) 4.6 2,50,567 Ratings & 10,731 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹67,999 ₹74,900 9% off Lowest Price Live Upto ₹46,750 Off on Exchange" [ref=f3e665] [cursor=pointer]:
+          - /url: /apple-iphone-15-black-128-gb/p/itm3234701b0863a?pid=MOBHQV9YR4CBTD9D&lid=LSTMOBHQV9YR4CBTD9DPLROKI&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_7&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YR4CBTD9D.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e666]:
+            - img "Apple iPhone 15 (Black, 128 GB)" [ref=f3e670]
+            - generic [ref=f3e671]: Add to Compare
+          - generic [ref=f3e681]:
+            - generic [ref=f3e682]:
+              - generic [ref=f3e683]: Apple iPhone 15 (Black, 128 GB)
+              - generic [ref=f3e684]:
+                - generic [ref=f3e685]: "4.6"
+                - generic [ref=f3e688]: 2,50,567 Ratings & 10,731 Reviews
+              - list [ref=f3e691]:
+                - listitem [ref=f3e692]: • 128 GB ROM
+                - listitem [ref=f3e693]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=f3e694]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=f3e695]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=f3e696]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=f3e697]:
+              - generic [ref=f3e699]:
+                - generic [ref=f3e700]: ₹67,999
+                - generic [ref=f3e701]: ₹74,900
+                - generic [ref=f3e702]: 9% off
+              - generic [ref=f3e705]: Lowest Price Live
+              - generic [ref=f3e709]:
+                - generic [ref=f3e710]: Upto
+                - generic [ref=f3e711]: ₹46,750
+                - generic [ref=f3e712]: Off on Exchange
+        - link "Apple iPhone 17 (Lavender, 512 GB) Add to Compare Apple iPhone 17 (Lavender, 512 GB) 4.6 52,544 Ratings & 3,604 Reviews • 512 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,18,100 ₹1,24,900 5% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e717] [cursor=pointer]:
+          - /url: /apple-iphone-17-lavender-512-gb/p/itm4129c66363e5b?pid=MOBHQV9YGGQJRZ39&lid=LSTMOBHQV9YGGQJRZ391YHPLM&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_8&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YGGQJRZ39.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e718]:
+            - img "Apple iPhone 17 (Lavender, 512 GB)" [ref=f3e722]
+            - generic [ref=f3e723]: Add to Compare
+          - generic [ref=f3e733]:
+            - generic [ref=f3e734]:
+              - generic [ref=f3e735]: Apple iPhone 17 (Lavender, 512 GB)
+              - generic [ref=f3e736]:
+                - generic [ref=f3e737]: "4.6"
+                - generic [ref=f3e740]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e743]:
+                - listitem [ref=f3e744]: • 512 GB ROM
+                - listitem [ref=f3e745]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e746]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e747]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e748]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e749]:
+              - generic [ref=f3e751]:
+                - generic [ref=f3e752]: ₹1,18,100
+                - generic [ref=f3e753]: ₹1,24,900
+                - generic [ref=f3e754]: 5% off
+              - generic [ref=f3e758]:
+                - generic [ref=f3e759]: Upto
+                - generic [ref=f3e760]: ₹70,150
+                - generic [ref=f3e761]: Off on Exchange
+              - generic [ref=f3e762]: Bank Offer
+        - link "Apple iPhone 17 (Sage, 512 GB) Add to Compare Apple iPhone 17 (Sage, 512 GB) 4.6 52,544 Ratings & 3,604 Reviews • 512 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,18,100 ₹1,24,900 5% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e769] [cursor=pointer]:
+          - /url: /apple-iphone-17-sage-512-gb/p/itmf72cc8eb900bb?pid=MOBHQV9YZAS89GFU&lid=LSTMOBHQV9YZAS89GFUMGWLWB&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_9&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YZAS89GFU.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e770]:
+            - img "Apple iPhone 17 (Sage, 512 GB)" [ref=f3e774]
+            - generic [ref=f3e775]: Add to Compare
+          - generic [ref=f3e785]:
+            - generic [ref=f3e786]:
+              - generic [ref=f3e787]: Apple iPhone 17 (Sage, 512 GB)
+              - generic [ref=f3e788]:
+                - generic [ref=f3e789]: "4.6"
+                - generic [ref=f3e792]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e795]:
+                - listitem [ref=f3e796]: • 512 GB ROM
+                - listitem [ref=f3e797]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e798]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e799]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e800]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e801]:
+              - generic [ref=f3e803]:
+                - generic [ref=f3e804]: ₹1,18,100
+                - generic [ref=f3e805]: ₹1,24,900
+                - generic [ref=f3e806]: 5% off
+              - generic [ref=f3e810]:
+                - generic [ref=f3e811]: Upto
+                - generic [ref=f3e812]: ₹70,150
+                - generic [ref=f3e813]: Off on Exchange
+              - generic [ref=f3e814]: Bank Offer
+        - link "Apple iPhone 17e (Black, 256 GB) Add to Compare Apple iPhone 17e (Black, 256 GB) 4.5 592 Ratings & 64 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP Rear Camera | 12MP Front Camera • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹79,900 Upto ₹53,750 Off on Exchange Bank Offer" [ref=f3e821] [cursor=pointer]:
+          - /url: /apple-iphone-17e-black-256-gb/p/itmc5e35ef75573c?pid=MOBHQV9YJXJ4BGD3&lid=LSTMOBHQV9YJXJ4BGD3FUFUT0&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_10&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YJXJ4BGD3.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e822]:
+            - img "Apple iPhone 17e (Black, 256 GB)" [ref=f3e826]
+            - generic [ref=f3e827]: Add to Compare
+          - generic [ref=f3e837]:
+            - generic [ref=f3e838]:
+              - generic [ref=f3e839]: Apple iPhone 17e (Black, 256 GB)
+              - generic [ref=f3e840]:
+                - generic [ref=f3e841]: "4.5"
+                - generic [ref=f3e844]: 592 Ratings & 64 Reviews
+              - list [ref=f3e847]:
+                - listitem [ref=f3e848]: • 256 GB ROM
+                - listitem [ref=f3e849]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=f3e850]: • 48MP Rear Camera | 12MP Front Camera
+                - listitem [ref=f3e851]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=f3e852]:
+              - generic [ref=f3e853]: ₹79,900
+              - generic [ref=f3e859]:
+                - generic [ref=f3e860]: Upto
+                - generic [ref=f3e861]: ₹53,750
+                - generic [ref=f3e862]: Off on Exchange
+              - generic [ref=f3e863]: Bank Offer
+        - link "Apple iPhone 17 (Black, 512 GB) Add to Compare Apple iPhone 17 (Black, 512 GB) 4.6 52,544 Ratings & 3,604 Reviews • 512 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,18,100 ₹1,24,900 5% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e870] [cursor=pointer]:
+          - /url: /apple-iphone-17-black-512-gb/p/itm6cfb794057ae7?pid=MOBHQV9YHPHJH6AG&lid=LSTMOBHQV9YHPHJH6AG9CLHXK&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_11&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YHPHJH6AG.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e871]:
+            - img "Apple iPhone 17 (Black, 512 GB)" [ref=f3e875]
+            - generic [ref=f3e876]: Add to Compare
+          - generic [ref=f3e886]:
+            - generic [ref=f3e887]:
+              - generic [ref=f3e888]: Apple iPhone 17 (Black, 512 GB)
+              - generic [ref=f3e889]:
+                - generic [ref=f3e890]: "4.6"
+                - generic [ref=f3e893]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e896]:
+                - listitem [ref=f3e897]: • 512 GB ROM
+                - listitem [ref=f3e898]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e899]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e900]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e901]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e902]:
+              - generic [ref=f3e904]:
+                - generic [ref=f3e905]: ₹1,18,100
+                - generic [ref=f3e906]: ₹1,24,900
+                - generic [ref=f3e907]: 5% off
+              - generic [ref=f3e911]:
+                - generic [ref=f3e912]: Upto
+                - generic [ref=f3e913]: ₹70,150
+                - generic [ref=f3e914]: Off on Exchange
+              - generic [ref=f3e915]: Bank Offer
+        - link "Apple iPhone 17 (Mist Blue, 512 GB) Add to Compare Apple iPhone 17 (Mist Blue, 512 GB) 4.6 52,544 Ratings & 3,604 Reviews • 512 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,18,100 ₹1,24,900 5% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e922] [cursor=pointer]:
+          - /url: /apple-iphone-17-mist-blue-512-gb/p/itm4eaa82f5f27dd?pid=MOBHQV9YJQFBTGUK&lid=LSTMOBHQV9YJQFBTGUK4H3PSO&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_12&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YJQFBTGUK.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e923]:
+            - img "Apple iPhone 17 (Mist Blue, 512 GB)" [ref=f3e927]
+            - generic [ref=f3e928]: Add to Compare
+          - generic [ref=f3e938]:
+            - generic [ref=f3e939]:
+              - generic [ref=f3e940]: Apple iPhone 17 (Mist Blue, 512 GB)
+              - generic [ref=f3e941]:
+                - generic [ref=f3e942]: "4.6"
+                - generic [ref=f3e945]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e948]:
+                - listitem [ref=f3e949]: • 512 GB ROM
+                - listitem [ref=f3e950]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e951]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e952]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e953]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e954]:
+              - generic [ref=f3e956]:
+                - generic [ref=f3e957]: ₹1,18,100
+                - generic [ref=f3e958]: ₹1,24,900
+                - generic [ref=f3e959]: 5% off
+              - generic [ref=f3e963]:
+                - generic [ref=f3e964]: Upto
+                - generic [ref=f3e965]: ₹70,150
+                - generic [ref=f3e966]: Off on Exchange
+              - generic [ref=f3e967]: Bank Offer
+        - link "Apple iPhone 17e (Soft Pink, 256 GB) Add to Compare Apple iPhone 17e (Soft Pink, 256 GB) 4.5 592 Ratings & 64 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP Rear Camera | 12MP Front Camera • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹79,900 Upto ₹53,750 Off on Exchange Bank Offer" [ref=f3e974] [cursor=pointer]:
+          - /url: /apple-iphone-17e-soft-pink-256-gb/p/itm35757475b7892?pid=MOBHQV9YGA23XAFA&lid=LSTMOBHQV9YGA23XAFASL5LJD&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_13&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YGA23XAFA.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e975]:
+            - img "Apple iPhone 17e (Soft Pink, 256 GB)" [ref=f3e979]
+            - generic [ref=f3e980]: Add to Compare
+          - generic [ref=f3e990]:
+            - generic [ref=f3e991]:
+              - generic [ref=f3e992]: Apple iPhone 17e (Soft Pink, 256 GB)
+              - generic [ref=f3e993]:
+                - generic [ref=f3e994]: "4.5"
+                - generic [ref=f3e997]: 592 Ratings & 64 Reviews
+              - list [ref=f3e1000]:
+                - listitem [ref=f3e1001]: • 256 GB ROM
+                - listitem [ref=f3e1002]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=f3e1003]: • 48MP Rear Camera | 12MP Front Camera
+                - listitem [ref=f3e1004]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=f3e1005]:
+              - generic [ref=f3e1006]: ₹79,900
+              - generic [ref=f3e1012]:
+                - generic [ref=f3e1013]: Upto
+                - generic [ref=f3e1014]: ₹53,750
+                - generic [ref=f3e1015]: Off on Exchange
+              - generic [ref=f3e1016]: Bank Offer
+        - link "Apple iPhone 18 Pro max (Burgundy, 256 GB) Add to Compare Apple iPhone 18 Pro max (Burgundy, 256 GB) 4.7 401 Ratings & 54 Reviews • 256 GB ROM • 17.53 cm (6.9 inch) Super Retina XDR Display • 48MP + 48MP + 48MP | 18MP Front Camera • A20 Pro chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,73,900 ₹1,79,900 3% off Lowest Price Live Upto ₹70,150 Off on Exchange" [ref=f3e1023] [cursor=pointer]:
+          - /url: /apple-iphone-18-pro-max-burgundy-256-gb/p/itm1d3fdd8d79809?pid=MOBHQT5JNQS7CKWR&lid=LSTMOBHQT5JNQS7CKWRQMKBVK&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_14&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQT5JNQS7CKWR.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1024]:
+            - img "Apple iPhone 18 Pro max (Burgundy, 256 GB)" [ref=f3e1028]
+            - generic [ref=f3e1029]: Add to Compare
+          - generic [ref=f3e1039]:
+            - generic [ref=f3e1040]:
+              - generic [ref=f3e1041]: Apple iPhone 18 Pro max (Burgundy, 256 GB)
+              - generic [ref=f3e1042]:
+                - generic [ref=f3e1043]: "4.7"
+                - generic [ref=f3e1046]: 401 Ratings & 54 Reviews
+              - list [ref=f3e1049]:
+                - listitem [ref=f3e1050]: • 256 GB ROM
+                - listitem [ref=f3e1051]: • 17.53 cm (6.9 inch) Super Retina XDR Display
+                - listitem [ref=f3e1052]: • 48MP + 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e1053]: • A20 Pro chip, 6 Core Processor Processor
+                - listitem [ref=f3e1054]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e1055]:
+              - generic [ref=f3e1057]:
+                - generic [ref=f3e1058]: ₹1,73,900
+                - generic [ref=f3e1059]: ₹1,79,900
+                - generic [ref=f3e1060]: 3% off
+              - generic [ref=f3e1063]: Lowest Price Live
+              - generic [ref=f3e1067]:
+                - generic [ref=f3e1068]: Upto
+                - generic [ref=f3e1069]: ₹70,150
+                - generic [ref=f3e1070]: Off on Exchange
+        - link "Apple iPhone 17 (White, 512 GB) Add to Compare Apple iPhone 17 (White, 512 GB) 4.6 52,544 Ratings & 3,604 Reviews • 512 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,18,100 ₹1,24,900 5% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e1075] [cursor=pointer]:
+          - /url: /apple-iphone-17-white-512-gb/p/itm096e857df9d13?pid=MOBHQV9YZWZXBZFU&lid=LSTMOBHQV9YZWZXBZFUUHBSOR&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_15&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YZWZXBZFU.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1076]:
+            - img "Apple iPhone 17 (White, 512 GB)" [ref=f3e1080]
+            - generic [ref=f3e1081]: Add to Compare
+          - generic [ref=f3e1091]:
+            - generic [ref=f3e1092]:
+              - generic [ref=f3e1093]: Apple iPhone 17 (White, 512 GB)
+              - generic [ref=f3e1094]:
+                - generic [ref=f3e1095]: "4.6"
+                - generic [ref=f3e1098]: 52,544 Ratings & 3,604 Reviews
+              - list [ref=f3e1101]:
+                - listitem [ref=f3e1102]: • 512 GB ROM
+                - listitem [ref=f3e1103]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e1104]: • 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e1105]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e1106]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e1107]:
+              - generic [ref=f3e1109]:
+                - generic [ref=f3e1110]: ₹1,18,100
+                - generic [ref=f3e1111]: ₹1,24,900
+                - generic [ref=f3e1112]: 5% off
+              - generic [ref=f3e1116]:
+                - generic [ref=f3e1117]: Upto
+                - generic [ref=f3e1118]: ₹70,150
+                - generic [ref=f3e1119]: Off on Exchange
+              - generic [ref=f3e1120]: Bank Offer
+        - link "Apple iPhone 17 Pro (Deep Blue, 256 GB) Add to Compare Apple iPhone 17 Pro (Deep Blue, 256 GB) 4.7 6,766 Ratings & 511 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,28,900 ₹1,34,900 4% off Lowest Price Live Upto ₹70,150 Off on Exchange" [ref=f3e1127] [cursor=pointer]:
+          - /url: /apple-iphone-17-pro-deep-blue-256-gb/p/itm239d0b996d7f0?pid=MOBHFN6YV7GYZHSM&lid=LSTMOBHFN6YV7GYZHSMJ4KB4S&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_16&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHFN6YV7GYZHSM.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1128]:
+            - img "Apple iPhone 17 Pro (Deep Blue, 256 GB)" [ref=f3e1132]
+            - generic [ref=f3e1133]: Add to Compare
+          - generic [ref=f3e1143]:
+            - generic [ref=f3e1144]:
+              - generic [ref=f3e1145]: Apple iPhone 17 Pro (Deep Blue, 256 GB)
+              - generic [ref=f3e1146]:
+                - generic [ref=f3e1147]: "4.7"
+                - generic [ref=f3e1150]: 6,766 Ratings & 511 Reviews
+              - list [ref=f3e1153]:
+                - listitem [ref=f3e1154]: • 256 GB ROM
+                - listitem [ref=f3e1155]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e1156]: • 48MP + 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e1157]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e1158]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e1159]:
+              - generic [ref=f3e1161]:
+                - generic [ref=f3e1162]: ₹1,28,900
+                - generic [ref=f3e1163]: ₹1,34,900
+                - generic [ref=f3e1164]: 4% off
+              - generic [ref=f3e1167]: Lowest Price Live
+              - generic [ref=f3e1171]:
+                - generic [ref=f3e1172]: Upto
+                - generic [ref=f3e1173]: ₹70,150
+                - generic [ref=f3e1174]: Off on Exchange
+        - link "Apple iPhone 17 Pro (Cosmic Orange, 256 GB) Add to Compare Apple iPhone 17 Pro (Cosmic Orange, 256 GB) 4.7 6,766 Ratings & 511 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,28,900 ₹1,34,900 4% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e1179] [cursor=pointer]:
+          - /url: /apple-iphone-17-pro-cosmic-orange-256-gb/p/itm76fe37ca9ea8c?pid=MOBHFN6YR8HF5BQ9&lid=LSTMOBHFN6YR8HF5BQ9QOBG1S&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_17&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHFN6YR8HF5BQ9.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1180]:
+            - img "Apple iPhone 17 Pro (Cosmic Orange, 256 GB)" [ref=f3e1184]
+            - generic [ref=f3e1185]: Add to Compare
+          - generic [ref=f3e1195]:
+            - generic [ref=f3e1196]:
+              - generic [ref=f3e1197]: Apple iPhone 17 Pro (Cosmic Orange, 256 GB)
+              - generic [ref=f3e1198]:
+                - generic [ref=f3e1199]: "4.7"
+                - generic [ref=f3e1202]: 6,766 Ratings & 511 Reviews
+              - list [ref=f3e1205]:
+                - listitem [ref=f3e1206]: • 256 GB ROM
+                - listitem [ref=f3e1207]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e1208]: • 48MP + 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e1209]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e1210]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e1211]:
+              - generic [ref=f3e1213]:
+                - generic [ref=f3e1214]: ₹1,28,900
+                - generic [ref=f3e1215]: ₹1,34,900
+                - generic [ref=f3e1216]: 4% off
+              - generic [ref=f3e1220]:
+                - generic [ref=f3e1221]: Upto
+                - generic [ref=f3e1222]: ₹70,150
+                - generic [ref=f3e1223]: Off on Exchange
+              - generic [ref=f3e1224]: Bank Offer
+        - link "Apple iPhone 18 Pro (Silver, 256 GB) Add to Compare Apple iPhone 18 Pro (Silver, 256 GB) 4.6 675 Ratings & 76 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP + 48MP | 18MP Front Camera • A20 Pro chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,58,900 ₹1,64,900 3% off Lowest Price Live Upto ₹70,150 Off on Exchange" [ref=f3e1231] [cursor=pointer]:
+          - /url: /apple-iphone-18-pro-silver-256-gb/p/itm5ce813274f766?pid=MOBHR2GUZHXFZGRH&lid=LSTMOBHR2GUZHXFZGRHLAZBKB&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_18&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHR2GUZHXFZGRH.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1232]:
+            - img "Apple iPhone 18 Pro (Silver, 256 GB)" [ref=f3e1236]
+            - generic [ref=f3e1237]: Add to Compare
+          - generic [ref=f3e1247]:
+            - generic [ref=f3e1248]:
+              - generic [ref=f3e1249]: Apple iPhone 18 Pro (Silver, 256 GB)
+              - generic [ref=f3e1250]:
+                - generic [ref=f3e1251]: "4.6"
+                - generic [ref=f3e1254]: 675 Ratings & 76 Reviews
+              - list [ref=f3e1257]:
+                - listitem [ref=f3e1258]: • 256 GB ROM
+                - listitem [ref=f3e1259]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e1260]: • 48MP + 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e1261]: • A20 Pro chip, 6 Core Processor Processor
+                - listitem [ref=f3e1262]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e1263]:
+              - generic [ref=f3e1265]:
+                - generic [ref=f3e1266]: ₹1,58,900
+                - generic [ref=f3e1267]: ₹1,64,900
+                - generic [ref=f3e1268]: 3% off
+              - generic [ref=f3e1271]: Lowest Price Live
+              - generic [ref=f3e1275]:
+                - generic [ref=f3e1276]: Upto
+                - generic [ref=f3e1277]: ₹70,150
+                - generic [ref=f3e1278]: Off on Exchange
+        - link "Apple iPhone 18 Pro (Glacier, 256 GB) Add to Compare Apple iPhone 18 Pro (Glacier, 256 GB) 4.6 675 Ratings & 76 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP + 48MP | 18MP Front Camera • A20 Pro chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,58,900 ₹1,64,900 3% off Lowest Price Live Upto ₹70,150 Off on Exchange" [ref=f3e1283] [cursor=pointer]:
+          - /url: /apple-iphone-18-pro-glacier-256-gb/p/itm3874a83c12f72?pid=MOBHR2GUJEXEBDCF&lid=LSTMOBHR2GUJEXEBDCFHTKLND&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_19&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHR2GUJEXEBDCF.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1284]:
+            - img "Apple iPhone 18 Pro (Glacier, 256 GB)" [ref=f3e1288]
+            - generic [ref=f3e1289]: Add to Compare
+          - generic [ref=f3e1299]:
+            - generic [ref=f3e1300]:
+              - generic [ref=f3e1301]: Apple iPhone 18 Pro (Glacier, 256 GB)
+              - generic [ref=f3e1302]:
+                - generic [ref=f3e1303]: "4.6"
+                - generic [ref=f3e1306]: 675 Ratings & 76 Reviews
+              - list [ref=f3e1309]:
+                - listitem [ref=f3e1310]: • 256 GB ROM
+                - listitem [ref=f3e1311]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e1312]: • 48MP + 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e1313]: • A20 Pro chip, 6 Core Processor Processor
+                - listitem [ref=f3e1314]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e1315]:
+              - generic [ref=f3e1317]:
+                - generic [ref=f3e1318]: ₹1,58,900
+                - generic [ref=f3e1319]: ₹1,64,900
+                - generic [ref=f3e1320]: 3% off
+              - generic [ref=f3e1323]: Lowest Price Live
+              - generic [ref=f3e1327]:
+                - generic [ref=f3e1328]: Upto
+                - generic [ref=f3e1329]: ₹70,150
+                - generic [ref=f3e1330]: Off on Exchange
+        - link "Apple iPhone 18 Pro (Black, 256 GB) Add to Compare Apple iPhone 18 Pro (Black, 256 GB) 4.6 675 Ratings & 76 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP + 48MP | 18MP Front Camera • A20 Pro chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,58,900 ₹1,64,900 3% off Lowest Price Live Upto ₹70,150 Off on Exchange" [ref=f3e1335] [cursor=pointer]:
+          - /url: /apple-iphone-18-pro-black-256-gb/p/itm63a95e8ef1485?pid=MOBHQT5QXWHHWVEQ&lid=LSTMOBHQT5QXWHHWVEQUK1HRN&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_20&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQT5QXWHHWVEQ.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1336]:
+            - img "Apple iPhone 18 Pro (Black, 256 GB)" [ref=f3e1340]
+            - generic [ref=f3e1341]: Add to Compare
+          - generic [ref=f3e1351]:
+            - generic [ref=f3e1352]:
+              - generic [ref=f3e1353]: Apple iPhone 18 Pro (Black, 256 GB)
+              - generic [ref=f3e1354]:
+                - generic [ref=f3e1355]: "4.6"
+                - generic [ref=f3e1358]: 675 Ratings & 76 Reviews
+              - list [ref=f3e1361]:
+                - listitem [ref=f3e1362]: • 256 GB ROM
+                - listitem [ref=f3e1363]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e1364]: • 48MP + 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e1365]: • A20 Pro chip, 6 Core Processor Processor
+                - listitem [ref=f3e1366]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e1367]:
+              - generic [ref=f3e1369]:
+                - generic [ref=f3e1370]: ₹1,58,900
+                - generic [ref=f3e1371]: ₹1,64,900
+                - generic [ref=f3e1372]: 3% off
+              - generic [ref=f3e1375]: Lowest Price Live
+              - generic [ref=f3e1379]:
+                - generic [ref=f3e1380]: Upto
+                - generic [ref=f3e1381]: ₹70,150
+                - generic [ref=f3e1382]: Off on Exchange
+        - link "Apple iPhone 18 Pro (Burgundy, 256 GB) Add to Compare Apple iPhone 18 Pro (Burgundy, 256 GB) 4.6 675 Ratings & 76 Reviews • 256 GB ROM • 16.0 cm (6.3 inch) Super Retina XDR Display • 48MP + 48MP + 48MP | 18MP Front Camera • A20 Pro chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,58,900 ₹1,64,900 3% off Lowest Price Live Upto ₹70,150 Off on Exchange" [ref=f3e1387] [cursor=pointer]:
+          - /url: /apple-iphone-18-pro-burgundy-256-gb/p/itm2b2c10b01cc46?pid=MOBHQT5JBPDHYHJM&lid=LSTMOBHQT5JBPDHYHJM3ZGIUY&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_21&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQT5JBPDHYHJM.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1388]:
+            - img "Apple iPhone 18 Pro (Burgundy, 256 GB)" [ref=f3e1392]
+            - generic [ref=f3e1393]: Add to Compare
+          - generic [ref=f3e1403]:
+            - generic [ref=f3e1404]:
+              - generic [ref=f3e1405]: Apple iPhone 18 Pro (Burgundy, 256 GB)
+              - generic [ref=f3e1406]:
+                - generic [ref=f3e1407]: "4.6"
+                - generic [ref=f3e1410]: 675 Ratings & 76 Reviews
+              - list [ref=f3e1413]:
+                - listitem [ref=f3e1414]: • 256 GB ROM
+                - listitem [ref=f3e1415]: • 16.0 cm (6.3 inch) Super Retina XDR Display
+                - listitem [ref=f3e1416]: • 48MP + 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e1417]: • A20 Pro chip, 6 Core Processor Processor
+                - listitem [ref=f3e1418]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e1419]:
+              - generic [ref=f3e1421]:
+                - generic [ref=f3e1422]: ₹1,58,900
+                - generic [ref=f3e1423]: ₹1,64,900
+                - generic [ref=f3e1424]: 3% off
+              - generic [ref=f3e1427]: Lowest Price Live
+              - generic [ref=f3e1431]:
+                - generic [ref=f3e1432]: Upto
+                - generic [ref=f3e1433]: ₹70,150
+                - generic [ref=f3e1434]: Off on Exchange
+        - link "Apple iPhone 17 Pro Max (Silver, 512 GB) Add to Compare Apple iPhone 17 Pro Max (Silver, 512 GB) 4.7 2,848 Ratings & 275 Reviews • 512 GB ROM • 17.53 cm (6.9 inch) Super Retina XDR Display • 48MP + 48MP + 48MP | 18MP Front Camera • A19 Chip, 6 Core Processor Processor • Apple One (1) Year Limited Warranty ₹1,63,900 ₹1,69,900 3% off Upto ₹70,150 Off on Exchange Bank Offer" [ref=f3e1439] [cursor=pointer]:
+          - /url: /apple-iphone-17-pro-max-silver-512-gb/p/itma57b8663dea65?pid=MOBHFN6YKEJCARGW&lid=LSTMOBHFN6YKEJCARGWKPZZNN&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_22&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHFN6YKEJCARGW.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1440]:
+            - img "Apple iPhone 17 Pro Max (Silver, 512 GB)" [ref=f3e1444]
+            - generic [ref=f3e1445]: Add to Compare
+          - generic [ref=f3e1455]:
+            - generic [ref=f3e1456]:
+              - generic [ref=f3e1457]: Apple iPhone 17 Pro Max (Silver, 512 GB)
+              - generic [ref=f3e1458]:
+                - generic [ref=f3e1459]: "4.7"
+                - generic [ref=f3e1462]: 2,848 Ratings & 275 Reviews
+              - list [ref=f3e1465]:
+                - listitem [ref=f3e1466]: • 512 GB ROM
+                - listitem [ref=f3e1467]: • 17.53 cm (6.9 inch) Super Retina XDR Display
+                - listitem [ref=f3e1468]: • 48MP + 48MP + 48MP | 18MP Front Camera
+                - listitem [ref=f3e1469]: • A19 Chip, 6 Core Processor Processor
+                - listitem [ref=f3e1470]: • Apple One (1) Year Limited Warranty
+            - generic [ref=f3e1471]:
+              - generic [ref=f3e1473]:
+                - generic [ref=f3e1474]: ₹1,63,900
+                - generic [ref=f3e1475]: ₹1,69,900
+                - generic [ref=f3e1476]: 3% off
+              - generic [ref=f3e1480]:
+                - generic [ref=f3e1481]: Upto
+                - generic [ref=f3e1482]: ₹70,150
+                - generic [ref=f3e1483]: Off on Exchange
+              - generic [ref=f3e1484]: Bank Offer
+        - link "Apple iPhone 17e (White, 256 GB) Add to Compare Apple iPhone 17e (White, 256 GB) 4.5 592 Ratings & 64 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP Rear Camera | 12MP Front Camera • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹79,900 Upto ₹53,750 Off on Exchange Bank Offer" [ref=f3e1491] [cursor=pointer]:
+          - /url: /apple-iphone-17e-white-256-gb/p/itm6a37b98add2ed?pid=MOBHQV9Y62MCGBQH&lid=LSTMOBHQV9Y62MCGBQHSC66EL&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_23&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9Y62MCGBQH.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1492]:
+            - img "Apple iPhone 17e (White, 256 GB)" [ref=f3e1496]
+            - generic [ref=f3e1497]: Add to Compare
+          - generic [ref=f3e1507]:
+            - generic [ref=f3e1508]:
+              - generic [ref=f3e1509]: Apple iPhone 17e (White, 256 GB)
+              - generic [ref=f3e1510]:
+                - generic [ref=f3e1511]: "4.5"
+                - generic [ref=f3e1514]: 592 Ratings & 64 Reviews
+              - list [ref=f3e1517]:
+                - listitem [ref=f3e1518]: • 256 GB ROM
+                - listitem [ref=f3e1519]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=f3e1520]: • 48MP Rear Camera | 12MP Front Camera
+                - listitem [ref=f3e1521]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=f3e1522]:
+              - generic [ref=f3e1523]: ₹79,900
+              - generic [ref=f3e1529]:
+                - generic [ref=f3e1530]: Upto
+                - generic [ref=f3e1531]: ₹53,750
+                - generic [ref=f3e1532]: Off on Exchange
+              - generic [ref=f3e1533]: Bank Offer
+        - link "Apple iPhone 17e (Black, 512 GB) Add to Compare Apple iPhone 17e (Black, 512 GB) 4.5 592 Ratings & 64 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP Rear Camera | 12MP Front Camera • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹1,04,900 Only few left Upto ₹70,150 Off on Exchange" [ref=f3e1540] [cursor=pointer]:
+          - /url: /apple-iphone-17e-black-512-gb/p/itmdfcdd7e07321a?pid=MOBHQV9YJETPPVJU&lid=LSTMOBHQV9YJETPPVJUKYWWFK&marketplace=FLIPKART&q=apple&store=tyy%2F4io&srno=s_1_24&otracker=search&otracker1=search&fm=organic&iid=cd5cb537-9e25-462b-b6d5-5cd4b1045c5c.MOBHQV9YJETPPVJU.SEARCH&ppt=None&ppn=None&ssid=3jkdtoibv40000001796719399692&qH=1f3870be274f6c49&ov_redirect=true
+          - generic [ref=f3e1541]:
+            - img "Apple iPhone 17e (Black, 512 GB)" [ref=f3e1545]
+            - generic [ref=f3e1546]: Add to Compare
+          - generic [ref=f3e1556]:
+            - generic [ref=f3e1557]:
+              - generic [ref=f3e1558]: Apple iPhone 17e (Black, 512 GB)
+              - generic [ref=f3e1559]:
+                - generic [ref=f3e1560]: "4.5"
+                - generic [ref=f3e1563]: 592 Ratings & 64 Reviews
+              - list [ref=f3e1566]:
+                - listitem [ref=f3e1567]: • 512 GB ROM
+                - listitem [ref=f3e1568]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=f3e1569]: • 48MP Rear Camera | 12MP Front Camera
+                - listitem [ref=f3e1570]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=f3e1571]:
+              - generic [ref=f3e1572]: ₹1,04,900
+              - generic [ref=f3e1577]: Only few left
+              - generic [ref=f3e1581]:
+                - generic [ref=f3e1582]: Upto
+                - generic [ref=f3e1583]: ₹70,150
+                - generic [ref=f3e1584]: Off on Exchange
+        - generic [ref=f3e1587]:
+          - generic [ref=f3e1588]: Page 1 of 18
+          - navigation [ref=f3e1589]:
+            - link "1" [ref=f3e1590] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=1
+            - link "2" [ref=f3e1591] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=2
+            - link "3" [ref=f3e1592] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=3
+            - link "4" [ref=f3e1593] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=4
+            - link "5" [ref=f3e1594] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=5
+            - link "6" [ref=f3e1595] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=6
+            - link "7" [ref=f3e1596] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=7
+            - link "8" [ref=f3e1597] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=8
+            - link "9" [ref=f3e1598] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=9
+            - link "10" [ref=f3e1599] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=10
+            - link "Next" [ref=f3e1600] [cursor=pointer]:
+              - /url: /search?q=apple&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off&page=2
+        - generic [ref=f3e1602]:
+          - text: Did you find what you were looking for?
+          - generic [ref=f3e1603]:
+            - generic [ref=f3e1604] [cursor=pointer]: "Yes"
+            - generic [ref=f3e1605] [cursor=pointer]: "No"
+    - generic [ref=f3e1607]:
+      - generic [ref=f3e1608]: Reviews for Popular Mobiles
+      - generic [ref=f3e1609]:
+        - generic [ref=f3e1610]:
+          - generic [ref=f3e1612]:
+            - img "Apple iPhone 17 Pro Max (Silver, 512 GB)"
+          - generic [ref=f3e1613]:
+            - link "1. Apple iPhone 17 Pro Max (Si... 4.7 2,848 Ratings&275 Reviews ₹1,63,900 3% off" [ref=f3e1614] [cursor=pointer]:
+              - /url: /apple-iphone-17-pro-max-silver-512-gb/p/itma57b8663dea65?pid=MOBHFN6YKEJCARGW&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=f3e1615]: 1. Apple iPhone 17 Pro Max (Si...
+              - generic [ref=f3e1617]:
+                - generic [ref=f3e1618]: "4.7"
+                - generic [ref=f3e1620]:
+                  - text: 2,848 Ratings
+                  - generic [ref=f3e1621]: "&275 Reviews"
+              - generic [ref=f3e1623]:
+                - generic [ref=f3e1624]: ₹1,63,900
+                - generic [ref=f3e1625]: 3% off
+            - list [ref=f3e1626]:
+              - listitem [ref=f3e1627]: 512 GB ROM
+              - listitem [ref=f3e1628]: 17.53 cm (6.9 inch) Super Retina XDR Display
+              - listitem [ref=f3e1629]: 48MP + 48MP + 48MP | 18MP Front Camera
+        - generic [ref=f3e1630]:
+          - generic [ref=f3e1631]: Most Helpful Review
+          - generic [ref=f3e1633]:
+            - generic [ref=f3e1634]:
+              - generic [ref=f3e1635]: "5"
+              - paragraph [ref=f3e1637]: Simply awesome
+            - generic [ref=f3e1638]: Best❤️ Thank you Flipkart.
+            - generic [ref=f3e1643]:
+              - paragraph [ref=f3e1644]: Aftab Ali
+              - paragraph [ref=f3e1649]: Certified Buyer
+              - paragraph [ref=f3e1650]: Oct, 2025
+        - generic [ref=f3e1651]:
+          - generic [ref=f3e1652]: Recent Review
+          - generic [ref=f3e1654]:
+            - generic [ref=f3e1655]:
+              - generic [ref=f3e1656]: "4"
+              - paragraph [ref=f3e1658]: Good choice
+            - generic [ref=f3e1659]: Comparitvely android this speakers not good. lot of bugs is there. Heavy weight mobile 250grams. otherwise everything good
+            - generic [ref=f3e1664]:
+              - paragraph [ref=f3e1665]: Aravindh Vijay
+              - paragraph [ref=f3e1670]: Certified Buyer
+              - paragraph [ref=f3e1671]: 1 month ago
+      - generic [ref=f3e1672]:
+        - generic [ref=f3e1673]:
+          - generic [ref=f3e1675]:
+            - img "Apple iPhone 18 Pro (Black, 256 GB)"
+          - generic [ref=f3e1676]:
+            - link "2. Apple iPhone 18 Pro (Black,... 4.6 675 Ratings&76 Reviews ₹1,58,900 3% off" [ref=f3e1677] [cursor=pointer]:
+              - /url: /apple-iphone-18-pro-black-256-gb/p/itm63a95e8ef1485?pid=MOBHQT5QXWHHWVEQ&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=f3e1678]: 2. Apple iPhone 18 Pro (Black,...
+              - generic [ref=f3e1680]:
+                - generic [ref=f3e1681]: "4.6"
+                - generic [ref=f3e1683]:
+                  - text: 675 Ratings
+                  - generic [ref=f3e1684]: "&76 Reviews"
+              - generic [ref=f3e1686]:
+                - generic [ref=f3e1687]: ₹1,58,900
+                - generic [ref=f3e1688]: 3% off
+            - list [ref=f3e1689]:
+              - listitem [ref=f3e1690]: 256 GB ROM
+              - listitem [ref=f3e1691]: 16.0 cm (6.3 inch) Super Retina XDR Display
+              - listitem [ref=f3e1692]: 48MP + 48MP + 48MP | 18MP Front Camera
+        - generic [ref=f3e1693]:
+          - generic [ref=f3e1694]: Most Helpful Review
+          - generic [ref=f3e1696]:
+            - generic [ref=f3e1697]:
+              - generic [ref=f3e1698]: "5"
+              - paragraph [ref=f3e1700]: Great product
+            - generic [ref=f3e1701]: No color can match this color aura 🫶🏻
+            - generic [ref=f3e1706]:
+              - paragraph [ref=f3e1707]: Rahul Kumar
+              - paragraph [ref=f3e1712]: Certified Buyer
+              - paragraph [ref=f3e1713]: 1 month ago
+        - generic [ref=f3e1714]:
+          - generic [ref=f3e1715]: Recent Review
+          - generic [ref=f3e1717]:
+            - generic [ref=f3e1718]:
+              - generic [ref=f3e1719]: "4"
+              - paragraph [ref=f3e1721]: Good quality product
+            - generic [ref=f3e1722]: Overall great but not value for money.. if you have 16/17 pro thn you don't need to upgrade to 18pro for any special reason
+            - generic [ref=f3e1727]:
+              - paragraph [ref=f3e1728]: A.B Barbhuiya
+              - paragraph [ref=f3e1733]: Certified Buyer
+              - paragraph [ref=f3e1734]: 1 day ago
+      - generic [ref=f3e1735]:
+        - generic [ref=f3e1736]:
+          - generic [ref=f3e1738]:
+            - img "Apple iPhone 17 Pro (Cosmic Orange, 256 GB)"
+          - generic [ref=f3e1739]:
+            - link "3. Apple iPhone 17 Pro (Cosmic... 4.7 6,766 Ratings&511 Reviews ₹1,28,900 4% off" [ref=f3e1740] [cursor=pointer]:
+              - /url: /apple-iphone-17-pro-cosmic-orange-256-gb/p/itm76fe37ca9ea8c?pid=MOBHFN6YR8HF5BQ9&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=f3e1741]: 3. Apple iPhone 17 Pro (Cosmic...
+              - generic [ref=f3e1743]:
+                - generic [ref=f3e1744]: "4.7"
+                - generic [ref=f3e1746]:
+                  - text: 6,766 Ratings
+                  - generic [ref=f3e1747]: "&511 Reviews"
+              - generic [ref=f3e1749]:
+                - generic [ref=f3e1750]: ₹1,28,900
+                - generic [ref=f3e1751]: 4% off
+            - list [ref=f3e1752]:
+              - listitem [ref=f3e1753]: 256 GB ROM
+              - listitem [ref=f3e1754]: 16.0 cm (6.3 inch) Super Retina XDR Display
+              - listitem [ref=f3e1755]: 48MP + 48MP + 48MP | 18MP Front Camera
+        - generic [ref=f3e1756]:
+          - generic [ref=f3e1757]: Most Helpful Review
+          - generic [ref=f3e1759]:
+            - generic [ref=f3e1760]:
+              - generic [ref=f3e1761]: "5"
+              - paragraph [ref=f3e1763]: Awesome
+            - generic [ref=f3e1764]: Super photo quality and overall best in segments
+            - generic [ref=f3e1769]:
+              - paragraph [ref=f3e1770]: Tuhin Subhra Das
+              - paragraph [ref=f3e1775]: Certified Buyer
+              - paragraph [ref=f3e1776]: 5 months ago
+        - generic [ref=f3e1777]:
+          - generic [ref=f3e1778]: Recent Review
+          - generic [ref=f3e1780]:
+            - generic [ref=f3e1781]:
+              - generic [ref=f3e1782]: "5"
+              - paragraph [ref=f3e1784]: Simply awesome
+            - generic [ref=f3e1785]: Value for money, Always fan of iphone
+            - generic [ref=f3e1790]:
+              - paragraph [ref=f3e1791]: Kondilla Pavan sai
+              - paragraph [ref=f3e1796]: Certified Buyer
+              - paragraph [ref=f3e1797]: 8 days ago
+      - generic [ref=f3e1798]:
+        - generic [ref=f3e1799]:
+          - generic [ref=f3e1801]:
+            - img "Apple iPhone 18 Pro max (Burgundy, 256 GB)"
+          - generic [ref=f3e1802]:
+            - link "4. Apple iPhone 18 Pro max (Bu... 4.7 401 Ratings&54 Reviews ₹1,73,900 3% off" [ref=f3e1803] [cursor=pointer]:
+              - /url: /apple-iphone-18-pro-max-burgundy-256-gb/p/itm1d3fdd8d79809?pid=MOBHQT5JNQS7CKWR&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=f3e1804]: 4. Apple iPhone 18 Pro max (Bu...
+              - generic [ref=f3e1806]:
+                - generic [ref=f3e1807]: "4.7"
+                - generic [ref=f3e1809]:
+                  - text: 401 Ratings
+                  - generic [ref=f3e1810]: "&54 Reviews"
+              - generic [ref=f3e1812]:
+                - generic [ref=f3e1813]: ₹1,73,900
+                - generic [ref=f3e1814]: 3% off
+            - list [ref=f3e1815]:
+              - listitem [ref=f3e1816]: 256 GB ROM
+              - listitem [ref=f3e1817]: 17.53 cm (6.9 inch) Super Retina XDR Display
+              - listitem [ref=f3e1818]: 48MP + 48MP + 48MP | 18MP Front Camera
+        - generic [ref=f3e1819]:
+          - generic [ref=f3e1820]: Most Helpful Review
+          - generic [ref=f3e1822]:
+            - generic [ref=f3e1823]:
+              - generic [ref=f3e1824]: "5"
+              - paragraph [ref=f3e1826]: Wonderful
+            - generic [ref=f3e1829]:
+              - generic [ref=f3e1830]: Came in pristine condition! I don’t need to say anything about the phone, it’s the best money can buy.Box was in little poor condition, but tha...
+              - generic [ref=f3e1831] [cursor=pointer]: Read full review
+            - generic [ref=f3e1833]:
+              - paragraph [ref=f3e1834]: Sahil Gondhedekar
+              - paragraph [ref=f3e1839]: Certified Buyer
+              - paragraph [ref=f3e1840]: 2 months ago
+        - generic [ref=f3e1841]:
+          - generic [ref=f3e1842]: Recent Review
+          - generic [ref=f3e1844]:
+            - generic [ref=f3e1845]:
+              - generic [ref=f3e1846]: "5"
+              - paragraph [ref=f3e1848]: Just wow!
+            - generic [ref=f3e1849]: Its not a phone, its a machine
+            - generic [ref=f3e1854]:
+              - paragraph [ref=f3e1855]: Ajay Kumar
+              - paragraph [ref=f3e1860]: Certified Buyer
+              - paragraph [ref=f3e1861]: 5 days ago
+      - generic [ref=f3e1862]:
+        - generic [ref=f3e1863]:
+          - generic [ref=f3e1865]:
+            - img "Apple iPhone 17e (Soft Pink, 256 GB)"
+          - generic [ref=f3e1866]:
+            - link "5. Apple iPhone 17e (Soft Pink... 4.5 592 Ratings&64 Reviews ₹79,900" [ref=f3e1867] [cursor=pointer]:
+              - /url: /apple-iphone-17e-soft-pink-256-gb/p/itm35757475b7892?pid=MOBHQV9YGA23XAFA&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=f3e1868]: 5. Apple iPhone 17e (Soft Pink...
+              - generic [ref=f3e1870]:
+                - generic [ref=f3e1871]: "4.5"
+                - generic [ref=f3e1873]:
+                  - text: 592 Ratings
+                  - generic [ref=f3e1874]: "&64 Reviews"
+              - generic [ref=f3e1875]: ₹79,900
+            - list [ref=f3e1878]:
+              - listitem [ref=f3e1879]: 256 GB ROM
+              - listitem [ref=f3e1880]: 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=f3e1881]: 48MP Rear Camera | 12MP Front Camera
+        - generic [ref=f3e1882]:
+          - generic [ref=f3e1883]: Most Helpful Review
+          - generic [ref=f3e1885]:
+            - generic [ref=f3e1886]:
+              - generic [ref=f3e1887]: "5"
+              - paragraph [ref=f3e1889]: Mind-blowing purchase
+            - generic [ref=f3e1890]: The Brand Doesnt Need any Rating
+            - generic [ref=f3e1895]:
+              - paragraph [ref=f3e1896]: Sushant Walli
+              - paragraph [ref=f3e1901]: Certified Buyer
+              - paragraph [ref=f3e1902]: 4 months ago
+        - generic [ref=f3e1903]:
+          - generic [ref=f3e1904]: Recent Review
+          - generic [ref=f3e1906]:
+            - generic [ref=f3e1907]:
+              - generic [ref=f3e1908]: "4"
+              - paragraph [ref=f3e1910]: Pretty good
+            - generic [ref=f3e1913]:
+              - generic [ref=f3e1914]: Best choice if you wish to upgrade from iPhone X,11,12,13,14. If you don’t care much about camera features like ultra-wide, cinematic mode and notch di...
+              - generic [ref=f3e1915] [cursor=pointer]: Read full review
+            - generic [ref=f3e1917]:
+              - paragraph [ref=f3e1918]: Vaitheeswaran R
+              - paragraph [ref=f3e1923]: Certified Buyer
+              - paragraph [ref=f3e1924]: 1 month ago
+  - contentinfo [ref=f3e1925]:
+    - generic [ref=f3e1927]:
+      - generic [ref=f3e1928]:
+        - generic [ref=f3e1929]:
+          - generic [ref=f3e1930]: ABOUT
+          - link "Contact Us" [ref=f3e1931] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+          - link "About Us" [ref=f3e1932] [cursor=pointer]:
+            - /url: https://corporate.flipkart.net/corporate-home
+          - link "Careers" [ref=f3e1933] [cursor=pointer]:
+            - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+          - link "Flipkart Stories" [ref=f3e1934] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+          - link "Press" [ref=f3e1935] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/category/top-stories/news/
+          - link "Corporate Information" [ref=f3e1936] [cursor=pointer]:
+            - /url: /corporate-information
+        - generic [ref=f3e1937]:
+          - generic [ref=f3e1938]: GROUP COMPANIES
+          - link "Myntra" [ref=f3e1939] [cursor=pointer]:
+            - /url: https://www.myntra.com/
+          - link "Cleartrip" [ref=f3e1940] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Shopsy" [ref=f3e1941] [cursor=pointer]:
+            - /url: https://www.shopsy.in/
+        - generic [ref=f3e1942]:
+          - generic [ref=f3e1943]: HELP
+          - link "Payments" [ref=f3e1944] [cursor=pointer]:
+            - /url: /pages/payments
+          - link "Shipping" [ref=f3e1945] [cursor=pointer]:
+            - /url: /pages/shipping
+          - link "Cancellation & Returns" [ref=f3e1946] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+          - link "FAQ" [ref=f3e1947] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+        - generic [ref=f3e1948]:
+          - generic [ref=f3e1949]: CONSUMER POLICY
+          - link "Cancellation & Returns" [ref=f3e1950] [cursor=pointer]:
+            - /url: /pages/returnpolicy?otracker=footer_navlinks
+          - link "Terms Of Use" [ref=f3e1951] [cursor=pointer]:
+            - /url: /pages/terms?otracker=footer_navlinks
+          - link "Security" [ref=f3e1952] [cursor=pointer]:
+            - /url: /pages/paymentsecurity?otracker=footer_navlinks
+          - link "Privacy" [ref=f3e1953] [cursor=pointer]:
+            - /url: /pages/privacypolicy?otracker=footer_navlinks
+          - link "Sitemap" [ref=f3e1954] [cursor=pointer]:
+            - /url: /sitemap?otracker=footer_navlinks
+          - link "Grievance Redressal" [ref=f3e1955] [cursor=pointer]:
+            - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+          - link "EPR Compliance" [ref=f3e1956] [cursor=pointer]:
+            - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+          - link "FSSAI Food Safety Connect App" [ref=f3e1957] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+          - link "Dark Pattern Self-Audit Certification" [ref=f3e1958] [cursor=pointer]:
+            - /url: https://static-assets-web.flixcart.com/apex-static/pdfs/declaration-fkn-dark-pattern-guidelines-4-1.pdf
+        - generic [ref=f3e1960]:
+          - generic [ref=f3e1961]: "Mail Us:"
+          - generic [ref=f3e1964]:
+            - paragraph [ref=f3e1965]: Flipkart Internet Private Limited,
+            - paragraph [ref=f3e1966]: Buildings Alyssa, Begonia &
+            - paragraph [ref=f3e1967]: Clove Embassy Tech Village,
+            - paragraph [ref=f3e1968]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=f3e1969]: Bengaluru, 560103,
+            - paragraph [ref=f3e1970]: Karnataka, India
+          - generic [ref=f3e1971]: Social
+          - generic [ref=f3e1972]:
+            - link [ref=f3e1974] [cursor=pointer]:
+              - /url: https://www.facebook.com/flipkart
+            - link [ref=f3e1977] [cursor=pointer]:
+              - /url: https://www.twitter.com/flipkart
+            - link [ref=f3e1980] [cursor=pointer]:
+              - /url: https://www.youtube.com/flipkart
+            - link [ref=f3e1983] [cursor=pointer]:
+              - /url: https://www.instagram.com/flipkart
+        - generic [ref=f3e1986]:
+          - generic [ref=f3e1987]: "Registered Office Address:"
+          - generic [ref=f3e1990]:
+            - paragraph [ref=f3e1991]: Flipkart Internet Private Limited,
+            - paragraph [ref=f3e1992]: Buildings Alyssa, Begonia &
+            - paragraph [ref=f3e1993]: Clove Embassy Tech Village,
+            - paragraph [ref=f3e1994]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=f3e1995]: Bengaluru, 560103,
+            - paragraph [ref=f3e1996]: Karnataka, India
+            - paragraph [ref=f3e1997]: "CIN : U51109KA2012PTC066107"
+            - paragraph [ref=f3e1998]:
+              - text: "Telephone:"
+              - link "044-45614700" [ref=f3e1999] [cursor=pointer]:
+                - /url: tel:044-45614700
+              - text: /
+              - link "044-67415800" [ref=f3e2000] [cursor=pointer]:
+                - /url: tel:044-67415800
+      - generic [ref=f3e2002]:
+        - link "Become a Seller" [ref=f3e2005] [cursor=pointer]:
+          - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+        - generic [ref=f3e2006]: Advertise
+        - link "Gift Cards" [ref=f3e2010] [cursor=pointer]:
+          - /url: /the-gift-card-store?otracker=footer_navlinks
+        - link "Help Center" [ref=f3e2013] [cursor=pointer]:
+          - /url: /helpcentre?otracker=footer_navlinks
+        - generic [ref=f3e2014]: © 2007-2026 Flipkart.com

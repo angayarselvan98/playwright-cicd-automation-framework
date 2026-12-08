@@ -1,0 +1,60 @@
+[    1524ms] [ERROR] Failed to load resource: the server responded with a status of 406 () @ https://sonic.fdp.api.flipkart.com/4/data/collector/business:0
+[    1524ms] [ERROR] Failed to load resource: the server responded with a status of 406 () @ https://sonic.fdp.api.flipkart.com/4/data/collector/business:0
+[    1784ms] [LOG] ServiceWorker registration successful with scope:  https://www.flipkart.com/ @ https://www.flipkart.com/:1
+[    1787ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    1787ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json:0
+[    1975ms] [LOG] Sync registration successfull for web push Heart beat @ https://www.flipkart.com/:1
+[    2307ms] [WARNING] Warning: Component with name Placeholderis not available. Returning a fallback View @ https://www.flipkart.com/:1
+[    2325ms] [WARNING] Warning: Component with name RNShimmeringViewis not available. Returning a fallback View @ https://www.flipkart.com/:1
+[    2331ms] [WARNING] Warning: Component with name GifViewis not available. Returning a fallback View @ https://www.flipkart.com/:1
+[    2331ms] [WARNING] Warning: Component with name LiveVideoViewis not available. Returning a fallback View @ https://www.flipkart.com/:1
+[    2331ms] [WARNING] Warning: Component with name HybridConditionTrackerViewis not available. Returning a fallback View @ https://www.flipkart.com/:1
+[    2408ms] [ERROR] Blocked script execution in 'about:blank' because the document's frame is sandboxed and the 'allow-scripts' permission is not set. @ about:blank:0
+[    2606ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/electronics.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2606ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/electronics.svg:0
+[    2614ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/all.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2614ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/all.svg:0
+[    2614ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/home-final.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2614ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/home-final.svg:0
+[    2614ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/food.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2614ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/food.svg:0
+[    2616ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/books.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2616ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/books.svg:0
+[    2617ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/beauty.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2618ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/beauty.svg:0
+[    2618ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/tv.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2618ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/tv.svg:0
+[    2618ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/toy.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2618ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/toy.svg:0
+[    2618ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/sport.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2618ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/sport.svg:0
+[    2628ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/fashion.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2628ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/fashion.svg:0
+[    2628ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/mobiles.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2628ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/mobiles.svg:0
+[    2628ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/furniture.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2628ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/furniture.svg:0
+[    2630ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/auto-new.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2630ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/auto-new.svg:0
+[    2631ms] [ERROR] Access to fetch at 'https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/auto-acc.svg' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response. @ https://www.flipkart.com/:0
+[    2631ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/auto-acc.svg:0
+[    2853ms] TypeError: Unhandled Promise Rejection: Cannot destructure property 'pageName' of 'T' as it is null.
+    at R.onChange (https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/LoginBSRenderer.js:1:59572)
+    at r.emit (https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/fkvendor.js:1:198244)
+    at t.emitChange (https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/fkvendor.js:1:297675)
+    at R.handler (https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/CrossPlatformModules.js:1:66966)
+    at e._invokeCallback (https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/fkvendor.js:1:179864)
+    at e.dispatch (https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/fkvendor.js:1:179666)
+    at r.dispatch (https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/fkvendor.js:1:178616)
+    at s (https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/app.js:1:43456)
+    at Object.clearV4StorePageData (https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/app.js:1:52054)
+    at https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/4806750ff119a78067bbe56bef0d3be6/app.js:1:86178
+[    8003ms] [LOG] Flipkart ♥'s web @ https://www.flipkart.com/search?q=APPLE&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off:15
+[    8077ms] [LOG] ServiceWorker registration successful with scope:  https://www.flipkart.com/ @ https://www.flipkart.com/search?q=APPLE&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off:15
+[    8140ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.flipkart.com/search?q=APPLE&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off:15
+[    8166ms] [ERROR] Failed to load resource: the server responded with a status of 406 () @ https://sonic.fdp.api.flipkart.com/4/data/collector/business:0
+[    8178ms] [ERROR] Failed to load resource: the server responded with a status of 406 () @ https://sonic.fdp.api.flipkart.com/4/data/collector/business:0
+[    8258ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://1.rome.api.flipkart.com/api/1/connekt/push/callback:0
+[    9752ms] [ERROR] Blocked script execution in 'about:blank' because the document's frame is sandboxed and the 'allow-scripts' permission is not set. @ about:blank:0
+[   12208ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.flipkart.com/search?q=APPLE&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off:15
+[   15367ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.flipkart.com/search?q=APPLE&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off:15

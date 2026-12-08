@@ -1,0 +1,420 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e14]:
+    - banner [ref=f6e18]:
+      - generic "Browse Flipkart" [ref=f6e20]:
+        - generic [ref=f6e21]:
+          - link "Flipkart marketplace dropdown" [ref=f6e22] [cursor=pointer]:
+            - /url: /
+            - img "FLIPKART" [ref=f6e23]
+          - img "Chevron" [ref=f6e24]
+      - generic [ref=f6e28]:
+        - button "Search for Products, Brands and More" [ref=f6e29] [cursor=pointer]:
+          - img "Search Icon" [ref=f6e30]
+        - textbox "Search for Products, Brands and More" [ref=f6e34]
+      - generic [ref=f6e35]:
+        - generic [ref=f6e40]:
+          - link "Login" [ref=f6e41] [cursor=pointer]:
+            - /url: /login?ret=/
+            - img "Login" [ref=f6e42]
+          - img "Chevron" [ref=f6e44]
+        - generic [ref=f6e49]:
+          - link "More" [ref=f6e50] [cursor=pointer]:
+            - /url: "#"
+          - img "Chevron" [ref=f6e52]
+        - link "Cart Cart" [ref=f6e55] [cursor=pointer]:
+          - /url: /viewcart?marketplace=FLIPKART
+          - img "Cart" [ref=f6e56]
+          - generic [ref=f6e57]: Cart
+    - generic [ref=f6e59]:
+      - generic [ref=f6e71]:
+        - generic [ref=f6e73]:
+          - generic [ref=f6e74]:
+            - generic [ref=f6e76]:
+              - link "Home" [ref=f6e77] [cursor=pointer]:
+                - /url: /
+              - generic [ref=f6e78]: /
+            - generic [ref=f6e80]:
+              - link "Mobiles & Accessories" [ref=f6e81] [cursor=pointer]:
+                - /url: /mobiles-accessories/pr?sid=tyy&marketplace=FLIPKART
+              - generic [ref=f6e82]: /
+            - generic [ref=f6e84]:
+              - link "Mobiles" [ref=f6e85] [cursor=pointer]:
+                - /url: /mobiles/pr?sid=tyy,4io&marketplace=FLIPKART
+              - generic [ref=f6e86]: /
+            - generic [ref=f6e88]:
+              - link "APPLE Mobiles" [ref=f6e89] [cursor=pointer]:
+                - /url: /mobiles/apple~brand/pr?sid=tyy,4io&marketplace=FLIPKART
+              - generic [ref=f6e90]: /
+          - button [ref=f6e91]
+        - generic [ref=f6e94]: iPhone 17 (Mist Blue, 256 GB)
+      - generic [ref=f6e100]:
+        - generic [ref=f6e110]:
+          - generic [ref=f6e113]:
+            - img "Image" [ref=f6e116]
+            - generic [ref=f6e117]: Key Highlights
+          - generic [ref=f6e121]:
+            - img "Image" [ref=f6e124]
+            - generic [ref=f6e125]: Key Highlights
+          - generic [ref=f6e140]:
+            - img "Image" [ref=f6e143]
+            - generic [ref=f6e144]: Key Highlights
+          - generic [ref=f6e148]:
+            - img "Image" [ref=f6e151]
+            - generic [ref=f6e152]: Key Highlights
+          - generic [ref=f6e154]:
+            - generic [ref=f6e156]:
+              - img "Image" [ref=f6e159]
+              - generic [ref=f6e160]: Key Highlights
+            - generic: "+7"
+        - generic [ref=f6e163]:
+          - link [ref=f6e172] [cursor=pointer]:
+            - /url: /apple-iphone-17-lavender-256-gb/p/itm5c650337c09ee?pid=MOBHQV9YDG7CGRAM&lid=LSTMOBHQV9YDG7CGRAMOQWOKL&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=RKIBLMI8LZV2_AD
+            - img "Image" [ref=f6e178]
+          - generic [ref=f6e186]:
+            - generic [ref=f6e187]:
+              - generic [ref=f6e188]: "Selected Color:"
+              - generic [ref=f6e189]: Mist Blue
+            - generic [ref=f6e196]:
+              - link [ref=f6e201] [cursor=pointer]:
+                - /url: /apple-iphone-17-black-256-gb/p/itmc61b40459dd98?pid=MOBHQV9YCUG4ZQZK&marketplace=FLIPKART&lid=LSTMOBHQV9YCUG4ZQZKUTWGGY
+                - img "Image" [ref=f6e205]
+              - link [ref=f6e211] [cursor=pointer]:
+                - /url: /apple-iphone-17-lavender-256-gb/p/itm5c650337c09ee?pid=MOBHQV9YDG7CGRAM&marketplace=FLIPKART&lid=LSTMOBHQV9YDG7CGRAMOQWOKL
+                - img "Image" [ref=f6e215]
+              - link [ref=f6e221] [cursor=pointer]:
+                - /url: /apple-iphone-17-mist-blue-256-gb/p/itmfd8c16e287599?pid=MOBHQV9YNVS7PXHH&marketplace=FLIPKART&lid=LSTMOBHQV9YNVS7PXHHYQWZJ4
+                - img "Image" [ref=f6e225]
+              - link [ref=f6e231] [cursor=pointer]:
+                - /url: /apple-iphone-17-sage-256-gb/p/itm410e85a5f1745?pid=MOBHQV9YZPQXFFGM&marketplace=FLIPKART&lid=LSTMOBHQV9YZPQXFFGMNN24WH
+                - img "Image" [ref=f6e235]
+              - link [ref=f6e241] [cursor=pointer]:
+                - /url: /apple-iphone-17-white-256-gb/p/itm68ad8410784c7?pid=MOBHQV9YAZYYWY8A&marketplace=FLIPKART&lid=LSTMOBHQV9YAZYYWY8A6D2THC
+                - img "Image" [ref=f6e245]
+          - generic [ref=f6e255]:
+            - generic [ref=f6e256]:
+              - generic [ref=f6e257]: "Variant:"
+              - generic [ref=f6e258]: 256 GB
+            - generic [ref=f6e265]:
+              - link "256 GB ↓7% 99,900 ₹93,100" [ref=f6e270] [cursor=pointer]:
+                - /url: /apple-iphone-17-mist-blue-256-gb/p/itmfd8c16e287599?pid=MOBHQV9YNVS7PXHH&marketplace=FLIPKART&lid=LSTMOBHQV9YNVS7PXHHYQWZJ4
+                - generic [ref=f6e271]: 256 GB
+                - generic [ref=f6e274]:
+                  - generic [ref=f6e275]: ↓7%
+                  - generic [ref=f6e276]: 99,900
+                - generic [ref=f6e277]: ₹93,100
+              - link "512 GB ↓5% 1,24,900 ₹1,18,100" [ref=f6e285] [cursor=pointer]:
+                - /url: /apple-iphone-17-mist-blue-512-gb/p/itm4eaa82f5f27dd?pid=MOBHQV9YJQFBTGUK&marketplace=FLIPKART&lid=LSTMOBHQV9YJQFBTGUK4H3PSO
+                - generic [ref=f6e286]: 512 GB
+                - generic [ref=f6e289]:
+                  - generic [ref=f6e290]: ↓5%
+                  - generic [ref=f6e291]: 1,24,900
+                - generic [ref=f6e292]: ₹1,18,100
+          - heading "Apple iPhone 17 (Mist Blue, 256 GB)" [level=1] [ref=f6e308]
+          - link "4.6 | 52,544" [ref=f6e316] [cursor=pointer]:
+            - /url: /ratings-reviews-details-page?pid=MOBHQV9YNVS7PXHH&lidMOBHQV9YNVS7PXHH&marketplace=FLIPKART
+            - generic [ref=f6e320]:
+              - generic [ref=f6e321]: "4.6"
+              - generic [ref=f6e324]: "| 52,544"
+          - generic [ref=f6e336]:
+            - generic [ref=f6e338]:
+              - generic [ref=f6e339]: 7%
+              - generic [ref=f6e344]: 99,900
+              - generic [ref=f6e346]: ₹93,100
+            - link "+₹299 Protect Promise Fee" [ref=f6e348] [cursor=pointer]:
+              - /url: /pp-protect-promise-fee?pid=MOBHQV9YNVS7PXHH&lid=LSTMOBHQV9YNVS7PXHHYQWZJ4
+          - generic [ref=f6e359]:
+            - generic [ref=f6e376]:
+              - generic [ref=f6e377]: Buy at ₹89,100
+              - generic [ref=f6e379]: Apply offers for maximum savings
+            - generic [ref=f6e388]:
+              - generic [ref=f6e398]:
+                - generic [ref=f6e400]:
+                  - generic [ref=f6e401]: ₹89,100
+                  - generic [ref=f6e402]: Lowest price for you
+                - generic [ref=f6e404]: OR
+                - generic [ref=f6e407]:
+                  - generic [ref=f6e408]: ₹10,495 x 9m
+                  - generic [ref=f6e409]: Pay ₹94,457
+              - generic [ref=f6e411]:
+                - generic [ref=f6e418]:
+                  - generic [ref=f6e420]:
+                    - generic [ref=f6e421]: Exchange offer
+                    - generic [ref=f6e433]:
+                      - generic [ref=f6e434]: Up to ₹70,150
+                      - generic [ref=f6e437]: Select a product to exchange
+                  - generic [ref=f6e449]:
+                    - generic [ref=f6e450]: Exchange offer
+                    - generic [ref=f6e451]: Up to ₹70,150
+                  - generic [ref=f6e452]: Apply
+                - generic [ref=f6e461]:
+                  - generic [ref=f6e462]: Bank offers
+                  - generic [ref=f6e479]:
+                    - generic [ref=f6e480]: Bank offers
+                    - generic [ref=f6e481]: ₹4,000 off
+                  - generic [ref=f6e482]: View EMI offers
+          - generic [ref=f6e495]:
+            - generic [ref=f6e496] [cursor=pointer]: Additional benefits on this purchase
+            - generic [ref=f6e510]:
+              - generic [ref=f6e514]:
+                - img "Image" [ref=f6e518]
+                - generic [ref=f6e519]: Unlock All coupon • 10% off
+              - generic [ref=f6e526]:
+                - img "Image" [ref=f6e530]
+                - generic [ref=f6e531]: Unlock Air fryer coupon • 10% off
+          - generic [ref=f6e542]:
+            - generic [ref=f6e543]: Delivery details
+            - generic [ref=f6e545]:
+              - generic [ref=f6e551]:
+                - generic [ref=f6e552]: "641001"
+                - generic [ref=f6e556]: Select delivery location
+              - generic [ref=f6e575]:
+                - generic [ref=f6e576]: Delivery by
+                - generic [ref=f6e577]: Friday, 11 Dec
+              - generic [ref=f6e588]:
+                - generic [ref=f6e589]:
+                  - generic [ref=f6e590]: "Seller: Vision Star"
+                  - link "See other sellers" [ref=f6e593] [cursor=pointer]:
+                    - /url: /sellers?pid=MOBHQV9YNVS7PXHH
+                - generic [ref=f6e595]:
+                  - generic [ref=f6e596]: "4.9"
+                  - generic [ref=f6e599]: •
+                  - generic [ref=f6e600]: 9 years with Flipkart
+          - generic [ref=f6e609]:
+            - generic [ref=f6e610] [cursor=pointer]: Shop with peace of mind
+            - generic [ref=f6e621]:
+              - link "Image Apple One (1) Year Limited Warranty" [ref=f6e623] [cursor=pointer]:
+                - /url: https://www.flipkart.com/item/product-warranty/itemId?pageKey=product-warranty&marketplace=FLIPKART&pin=641001&lid=LSTMOBHQV9YNVS7PXHHYQWZJ4&pid=MOBHQV9YNVS7PXHH
+                - generic [ref=f6e628]:
+                  - img "Image" [ref=f6e632]
+                  - generic [ref=f6e633]: Apple One (1) Year Limited Warranty
+              - generic [ref=f6e636]:
+                - link "7-day brand support" [ref=f6e641] [cursor=pointer]:
+                  - /url: https://www.flipkart.com/ascpolicy-store?marketplace=FLIPKART
+                - link "Cash on Delivery" [ref=f6e655] [cursor=pointer]:
+                  - /url: https://www.flipkart.com/item/payments-callout/itemId?pageKey=payments-callout&marketplace=Flipkart&pin=641001&lid=LSTMOBHQV9YNVS7PXHHYQWZJ4&pid=MOBHQV9YNVS7PXHH?marketplace=FLIPKART
+                - link "Flipkart Assured" [ref=f6e667] [cursor=pointer]:
+                  - /url: http://www.flipkart.com/flipkart-plus-assured-store?marketplace=FLIPKART
+          - generic [ref=f6e684]:
+            - generic [ref=f6e685] [cursor=pointer]: Product highlights
+            - generic [ref=f6e697]:
+              - generic [ref=f6e700]:
+                - img "Image" [ref=f6e704]
+                - generic [ref=f6e705]: 256 GB ROM
+              - generic [ref=f6e709]:
+                - img "Image" [ref=f6e713]
+                - generic [ref=f6e714]: A19 Chip, 6 Core Processor | Hexa Core | 4.26 GHz Clock Speed
+              - generic [ref=f6e718]:
+                - img "Image" [ref=f6e722]
+                - generic [ref=f6e723]: 48MP + 48MP Rear Camera
+              - generic [ref=f6e727]:
+                - img "Image" [ref=f6e731]
+                - generic [ref=f6e732]: 18MP Front Camera
+              - generic [ref=f6e736]:
+                - img "Image" [ref=f6e740]
+                - generic [ref=f6e741]: 6.3 inch All Screen OLED Display
+          - generic [ref=f6e753]:
+            - generic [ref=f6e754] [cursor=pointer]: All details
+            - generic [ref=f6e764]:
+              - generic [ref=f6e766]:
+                - generic [ref=f6e767]: Showcase
+                - generic [ref=f6e772]: Specifications
+                - generic [ref=f6e777]: Warranty
+                - generic [ref=f6e782]: Manufacturer info
+              - generic [ref=f6e788]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - img "Image"
+                  - generic [ref=f6e793]: Show More
+          - generic [ref=f6e826]:
+            - generic [ref=f6e834]:
+              - generic [ref=f6e835]: Buy with EMI
+              - generic [ref=f6e838]: From ₹31,917/m
+            - generic [ref=f6e846]:
+              - generic [ref=f6e847]: Buy now
+              - generic [ref=f6e851]:
+                - generic [ref=f6e852]: a
+                - generic [ref=f6e854]: t
+                - generic [ref=f6e858]: ₹
+                - generic [ref=f6e861]:
+                  - generic [ref=f6e862]: "0"
+                  - generic [ref=f6e864]: "1"
+                  - generic [ref=f6e866]: "2"
+                  - generic [ref=f6e868]: "3"
+                  - generic [ref=f6e870]: "4"
+                  - generic [ref=f6e872]: "5"
+                  - generic [ref=f6e874]: "6"
+                  - generic [ref=f6e876]: "7"
+                  - generic [ref=f6e878]: "8"
+                  - generic [ref=f6e880]: "9"
+                - generic [ref=f6e883]:
+                  - generic [ref=f6e884]: "0"
+                  - generic [ref=f6e886]: "1"
+                  - generic [ref=f6e888]: "2"
+                  - generic [ref=f6e890]: "3"
+                  - generic [ref=f6e892]: "4"
+                  - generic [ref=f6e894]: "5"
+                  - generic [ref=f6e896]: "6"
+                  - generic [ref=f6e898]: "7"
+                  - generic [ref=f6e900]: "8"
+                  - generic [ref=f6e902]: "9"
+                - generic [ref=f6e904]: ","
+                - generic [ref=f6e907]:
+                  - generic [ref=f6e908]: "0"
+                  - generic [ref=f6e910]: "1"
+                  - generic [ref=f6e912]: "2"
+                  - generic [ref=f6e914]: "3"
+                  - generic [ref=f6e916]: "4"
+                  - generic [ref=f6e918]: "5"
+                  - generic [ref=f6e920]: "6"
+                  - generic [ref=f6e922]: "7"
+                  - generic [ref=f6e924]: "8"
+                  - generic [ref=f6e926]: "9"
+                - generic [ref=f6e929]:
+                  - generic [ref=f6e930]: "0"
+                  - generic [ref=f6e932]: "1"
+                  - generic [ref=f6e934]: "2"
+                  - generic [ref=f6e936]: "3"
+                  - generic [ref=f6e938]: "4"
+                  - generic [ref=f6e940]: "5"
+                  - generic [ref=f6e942]: "6"
+                  - generic [ref=f6e944]: "7"
+                  - generic [ref=f6e946]: "8"
+                  - generic [ref=f6e948]: "9"
+                - generic [ref=f6e951]:
+                  - generic [ref=f6e952]: "0"
+                  - generic [ref=f6e954]: "1"
+                  - generic [ref=f6e956]: "2"
+                  - generic [ref=f6e958]: "3"
+                  - generic [ref=f6e960]: "4"
+                  - generic [ref=f6e962]: "5"
+                  - generic [ref=f6e964]: "6"
+                  - generic [ref=f6e966]: "7"
+                  - generic [ref=f6e968]: "8"
+                  - generic [ref=f6e970]: "9"
+      - generic [ref=f6e973]: Hang on, loading content
+      - generic [ref=f6e987]:
+        - generic [ref=f6e988]: More about Apple iPhone 17 (Mist Blue, 256 GB)
+        - generic [ref=f6e989]: +
+      - contentinfo [ref=f6e990]:
+        - generic [ref=f6e992]:
+          - generic [ref=f6e993]:
+            - generic [ref=f6e994]:
+              - generic [ref=f6e995]: ABOUT
+              - link "Contact Us" [ref=f6e996] [cursor=pointer]:
+                - /url: /helpcentre?otracker=footer_navlinks
+              - link "About Us" [ref=f6e997] [cursor=pointer]:
+                - /url: https://corporate.flipkart.net/corporate-home
+              - link "Careers" [ref=f6e998] [cursor=pointer]:
+                - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+              - link "Flipkart Stories" [ref=f6e999] [cursor=pointer]:
+                - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+              - link "Press" [ref=f6e1000] [cursor=pointer]:
+                - /url: http://stories.flipkart.com/category/top-stories/news/
+              - link "Corporate Information" [ref=f6e1001] [cursor=pointer]:
+                - /url: /corporate-information
+            - generic [ref=f6e1002]:
+              - generic [ref=f6e1003]: GROUP COMPANIES
+              - link "Myntra" [ref=f6e1004] [cursor=pointer]:
+                - /url: https://www.myntra.com/
+              - link "Cleartrip" [ref=f6e1005] [cursor=pointer]:
+                - /url: https://www.cleartrip.com/
+              - link "Shopsy" [ref=f6e1006] [cursor=pointer]:
+                - /url: https://www.shopsy.in
+            - generic [ref=f6e1007]:
+              - generic [ref=f6e1008]: HELP
+              - link "Payments" [ref=f6e1009] [cursor=pointer]:
+                - /url: /pages/payments
+              - link "Shipping" [ref=f6e1010] [cursor=pointer]:
+                - /url: /pages/shipping
+              - link "Cancellation & Returns" [ref=f6e1011] [cursor=pointer]:
+                - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+              - link "FAQ" [ref=f6e1012] [cursor=pointer]:
+                - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+            - generic [ref=f6e1013]:
+              - generic [ref=f6e1014]: CONSUMER POLICY
+              - link "Cancellation & Returns" [ref=f6e1015] [cursor=pointer]:
+                - /url: /pages/returnpolicy?otracker=footer_navlinks
+              - link "Terms Of Use" [ref=f6e1016] [cursor=pointer]:
+                - /url: /pages/terms?otracker=footer_navlinks
+              - link "Security" [ref=f6e1017] [cursor=pointer]:
+                - /url: /pages/paymentsecurity?otracker=footer_navlinks
+              - link "Privacy" [ref=f6e1018] [cursor=pointer]:
+                - /url: /pages/privacypolicy?otracker=footer_navlinks
+              - link "Sitemap" [ref=f6e1019] [cursor=pointer]:
+                - /url: /sitemap?otracker=footer_navlinks
+              - link "Grievance Redressal" [ref=f6e1020] [cursor=pointer]:
+                - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+              - link "EPR Compliance" [ref=f6e1021] [cursor=pointer]:
+                - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+              - link "FSSAI Food Safety Connect App" [ref=f6e1022] [cursor=pointer]:
+                - /url: https://fssai.gov.in/cms/food-safety-connect.php
+              - link "Dark Pattern Self-Audit Certification" [ref=f6e1023] [cursor=pointer]:
+                - /url: https://static-assets-web.flixcart.com/apex-static/pdfs/declaration-fkn-dark-pattern-guidelines-4-1.pdf
+            - generic [ref=f6e1024]:
+              - generic [ref=f6e1025]: "Mail Us:"
+              - generic [ref=f6e1026]:
+                - paragraph [ref=f6e1027]: Flipkart Internet Private Limited,
+                - paragraph [ref=f6e1028]: Buildings Alyssa, Begonia &
+                - paragraph [ref=f6e1029]: Clove Embassy Tech Village,
+                - paragraph [ref=f6e1030]: Outer Ring Road, Devarabeesanahalli Village,
+                - paragraph [ref=f6e1031]: Bengaluru, 560103,
+                - paragraph [ref=f6e1032]: Karnataka, India
+              - generic [ref=f6e1033]: "Social:"
+              - generic [ref=f6e1034]:
+                - link "Facebook" [ref=f6e1036] [cursor=pointer]:
+                  - /url: https://www.facebook.com/flipkart
+                  - img "Facebook" [ref=f6e1037]
+                - link "Twitter" [ref=f6e1039] [cursor=pointer]:
+                  - /url: https://www.twitter.com/flipkart
+                  - img "Twitter" [ref=f6e1040]
+                - link "YouTube" [ref=f6e1042] [cursor=pointer]:
+                  - /url: https://www.youtube.com/flipkart
+                  - img "YouTube" [ref=f6e1043]
+                - link "Instagram" [ref=f6e1045] [cursor=pointer]:
+                  - /url: https://www.instagram.com/flipkart
+                  - img "Instagram" [ref=f6e1046]
+            - generic [ref=f6e1047]:
+              - generic [ref=f6e1048]: "Registered Office Address:"
+              - generic [ref=f6e1049]:
+                - paragraph [ref=f6e1050]: Flipkart Internet Private Limited,
+                - paragraph [ref=f6e1051]: Buildings Alyssa, Begonia &
+                - paragraph [ref=f6e1052]: Clove Embassy Tech Village,
+                - paragraph [ref=f6e1053]: Outer Ring Road, Devarabeesanahalli Village,
+                - paragraph [ref=f6e1054]: Bengaluru, 560103,
+                - paragraph [ref=f6e1055]: Karnataka, India
+                - paragraph [ref=f6e1056]: "CIN : U51109KA2012PTC066107"
+                - paragraph
+                - paragraph [ref=f6e1057]:
+                  - text: "Telephone:"
+                  - link "044-45614700" [ref=f6e1058] [cursor=pointer]:
+                    - /url: tel:044-45614700
+                  - text: /
+                  - link "044-67415800" [ref=f6e1059] [cursor=pointer]:
+                    - /url: tel:044-67415800
+          - generic [ref=f6e1060]:
+            - generic [ref=f6e1061]:
+              - img "Become a Seller" [ref=f6e1062]
+              - link "Become a Seller" [ref=f6e1063] [cursor=pointer]:
+                - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+            - generic [ref=f6e1064]:
+              - img "Advertise" [ref=f6e1065]
+              - generic "Advertise" [ref=f6e1066]
+            - generic [ref=f6e1067]:
+              - img "Gift Cards" [ref=f6e1068]
+              - link "Gift Cards" [ref=f6e1069] [cursor=pointer]:
+                - /url: /the-gift-card-store?otracker=footer_navlinks
+            - generic [ref=f6e1070]:
+              - img "Help Center" [ref=f6e1071]
+              - link "Help Center" [ref=f6e1072] [cursor=pointer]:
+                - /url: /helpcentre?otracker=footer_navlinks
+            - generic [ref=f6e1073]: © 2007-2026 Flipkart.com
+            - img "Payment methods"
+  - contentinfo
