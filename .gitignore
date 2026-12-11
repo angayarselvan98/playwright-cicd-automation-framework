@@ -6,3 +6,8 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Local environment files (Docker env selection); keep the templates
+.env
+.env.*
+!.env.*.example

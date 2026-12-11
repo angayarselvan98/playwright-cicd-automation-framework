@@ -1,0 +1,45 @@
+# Keep the image small and free of secrets. Only the test framework is copied.
+
+# Dependencies are installed inside the image with `npm ci`
+node_modules
+**/node_modules
+
+# Version control and CI metadata
+.git
+.gitignore
+.github
+
+# Secrets and local environment files (passed at runtime instead)
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+
+# Reports and test artifacts from local runs
+playwright-report
+test-results
+blob-report
+playwright/.cache
+playwright/.auth
+.playwright-mcp
+
+# Application source under test: the tests run against the hosted site, not these
+backend
+frontend
+
+# Editor, OS, AI-assistant and documentation files not needed to run tests
+.claude
+.mcp.json
+.vscode
+.idea
+.DS_Store
+**/.DS_Store
+*.md
+docs
+
+# Docker files themselves
+Dockerfile
+.dockerignore
+compose.yaml
