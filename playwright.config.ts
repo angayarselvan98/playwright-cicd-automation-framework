@@ -8,7 +8,7 @@ export default defineConfig({
   workers: process.env.CI ? 2 : undefined,
   reporter: 'html',
   use: {
-    baseURL: 'https://eventhub.rahulshettyacademy.com',
+    baseURL: process.env.BASE_URL || 'https://eventhub.rahulshettyacademy.com',
     viewport: { width:1200, height: 600},
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',

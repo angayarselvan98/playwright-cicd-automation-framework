@@ -1,0 +1,49 @@
+# Docker Compose setup for running the Playwright suite.
+# Requires Docker Compose v2.24+ (for the optional env_file below).
+#
+#   docker compose build                                  # build the image
+#   docker compose run --rm tests                         # all tests
+#   docker compose run --rm smoke                         # smoke (@p0) tests
+#   docker compose run --rm regression                    # full regression
+#   docker compose run --rm tests tests/simple-scenarios.spec.ts -g "login page"
+#   TEST_ENV=staging docker compose run --rm smoke        # pick an environment
+#
+# Anything after the service name is passed straight to `playwright test`.
+# See DOCKER_README.md for details.
+
+x-playwright: &playwright
+  image: ${IMAGE_NAME:-cicd-playwright-tests}:${IMAGE_TAG:-latest}
+  build:
+    context: .
+    dockerfile: Dockerfile
+  # tini as PID 1: forwards Ctrl+C and reaps zombie browser processes
+  init: true
+  # Chromium uses /dev/shm heavily; the default 64 MB causes crashes.
+  # Playwright's docs recommend ipc: host. If your platform forbids it,
+  # remove this line and use `shm_size: "2gb"` instead.
+  ipc: host
+  # Variables come from .env.<TEST_ENV> (default: .env.qa), if that file exists.
+  # It is read at runtime only and never copied into the image.
+  env_file:
+    - path: .env.${TEST_ENV:-qa}
+      required: false
+  environment:
+    TEST_ENV: ${TEST_ENV:-qa}
+  # Reports, screenshots, videos and traces land in the same folders as a local run.
+  volumes:
+    - ./playwright-report:/app/playwright-report
+    - ./test-results:/app/test-results
+
+services:
+  tests:
+    <<: *playwright
+
+  smoke:
+    <<: *playwright
+    # @p0 is the PR-gate tag defined in docs/test-strategy.md. Override with SMOKE_GREP.
+    entrypoint: ["npx", "--no-install", "playwright", "test", "--grep", "${SMOKE_GREP:-@p0}"]
+
+  regression:
+    <<: *playwright
+    # Regression = the whole suite ("Nightly" in docs/test-strategy.md). Override with REGRESSION_GREP.
+    entrypoint: ["npx", "--no-install", "playwright", "test", "--grep", "${REGRESSION_GREP:-.}"]
