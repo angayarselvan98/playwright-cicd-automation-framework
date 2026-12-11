@@ -1,0 +1,113 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e5]:
+          - generic [ref=f1e6]: RSA
+          - generic [ref=f1e7]: Rahul Shetty Academy
+        - generic [ref=f1e11]:
+          - generic [ref=f1e12]:
+            - generic [ref=f1e13]: Next event · In person
+            - generic [ref=f1e14]: Limited seats
+          - generic [ref=f1e16]:
+            - img "Rahul Shetty" [ref=f1e17]
+            - generic [ref=f1e18]:
+              - heading "QA Summit Hyderabad" [level=3] [ref=f1e19]
+              - paragraph [ref=f1e20]: with Rahul Shetty
+              - paragraph [ref=f1e21]: Instructor to 1M+ QA learners · Founder, Rahul Shetty Academy
+          - paragraph [ref=f1e22]: Let's get 2027 right. See how QA is evolving in the AI era and set your career goals in a focused 4-hour event with Rahul Shetty.
+          - generic [ref=f1e23]:
+            - generic [ref=f1e24]:
+              - generic [aria-hidden] [ref=f1e25]: 📅
+              - text: Sat, 30 Jan 2027 · 10:00 AM – 2:00 PM
+            - generic [ref=f1e26]:
+              - generic [aria-hidden] [ref=f1e27]: 📍
+              - text: IEI ESCI Convention Centre, Gachibowli
+          - generic [ref=f1e28]:
+            - generic [ref=f1e29]: AI Testing
+            - generic [ref=f1e30]: Test Automation
+            - generic [ref=f1e31]: Career Guidance
+          - generic [ref=f1e32]:
+            - generic [ref=f1e33]:
+              - paragraph [ref=f1e34]: Agenda
+              - paragraph [ref=f1e35]: 8 sessions · live Q&A with Rahul Shetty
+            - list [ref=f1e36]:
+              - listitem [ref=f1e37]:
+                - generic [ref=f1e38]: 10:00
+                - generic [ref=f1e39]: "Opening keynote: The State of Software Testing in 2027"
+              - listitem [ref=f1e40]:
+                - generic [ref=f1e41]: 10:15
+                - generic [ref=f1e42]: "The Evolution of AI in Testing: Prompting → Context → Skills → AI Agents"
+              - listitem [ref=f1e43]:
+                - generic [ref=f1e44]: 10:45
+                - generic [ref=f1e45]: "Beyond Script Generation: AI Across the Entire Testing Lifecycle"
+              - listitem [ref=f1e46]:
+                - generic [ref=f1e47]: 11:15
+                - generic [ref=f1e48]: "Don't Just Prompt AI: Teach It Your Thought Process"
+              - listitem [ref=f1e49]:
+                - generic [ref=f1e50]: 11:40
+                - generic [ref=f1e51]: Networking & refreshment break
+              - listitem [ref=f1e52]:
+                - generic [ref=f1e53]: 12:00
+                - generic [ref=f1e54]: "The Future of QA Roles: How Mid & Senior Testers Must Evolve"
+              - listitem [ref=f1e55]:
+                - generic [ref=f1e56]: 12:30
+                - generic [ref=f1e57]: AI May Change Tools, But These QA Skills Will Always Win Jobs
+              - listitem [ref=f1e58]:
+                - generic [ref=f1e59]: 12:55
+                - generic [ref=f1e60]: "From Tester to Creator: Building a Startup Mindset in QA"
+              - listitem [ref=f1e61]:
+                - generic [ref=f1e62]: 13:20
+                - generic [ref=f1e63]: "Your 2027 Career Upgrade: Manual → Automation → AI-Enabled QA"
+              - listitem [ref=f1e64]:
+                - generic [ref=f1e65]: 13:45
+                - generic [ref=f1e66]: Closing session + live Q&A
+          - link "Book your seat — Hyderabad, 30 Jan" [ref=f1e67] [cursor=pointer]:
+            - /url: https://rahulshettyacademy.com/hyd-qa-summit
+          - paragraph [ref=f1e70]: Only a limited number of seats available — book early
+        - list [ref=f1e72]:
+          - listitem [ref=f1e73]:
+            - generic [ref=f1e74]: ⚡
+            - generic [ref=f1e75]: Live REST APIs — test real endpoints, not mocks
+          - listitem [ref=f1e76]:
+            - generic [ref=f1e77]: 🔒
+            - generic [ref=f1e78]: Isolated sandbox — your data, your tests, no conflicts
+          - listitem [ref=f1e79]:
+            - generic [ref=f1e80]: 🎫
+            - generic [ref=f1e81]: Auth, CRUD, bookings — flows you'll face on the job
+          - listitem [ref=f1e82]:
+            - generic [ref=f1e83]: 🤖
+            - generic [ref=f1e84]: Built for Selenium, Playwright, RestAssured & more
+      - generic [ref=f1e86]:
+        - paragraph [ref=f1e87]: 50,000+
+        - paragraph [ref=f1e88]: QA engineers trained worldwide
+    - generic [ref=f1e90]:
+      - generic [ref=f1e91]:
+        - 'heading "The #1 QA Practice Hub for Automation Engineers" [level=2] [ref=f1e92]': "The #1 QA Practice Hubfor Automation Engineers"
+        - paragraph [ref=f1e93]: EventHub is a production-grade practice app designed so you can sharpen your testing skills on real-world scenarios — before your next interview or project.
+      - link "API Documentation (Swagger)" [ref=f1e94] [cursor=pointer]:
+        - /url: https://api.eventhub.rahulshettyacademy.com/api/docs
+      - generic [ref=f1e97]:
+        - generic [ref=f1e98]:
+          - heading "Sign in to EventHub" [level=1] [ref=f1e102]
+          - paragraph [ref=f1e103]: Enter your credentials to continue
+        - generic [ref=f1e104]:
+          - generic [ref=f1e105]:
+            - generic [ref=f1e106]: Email
+            - textbox "Email" [ref=f1e107]:
+              - /placeholder: you@email.com
+          - generic [ref=f1e108]:
+            - generic [ref=f1e109]: Password
+            - textbox "Password" [ref=f1e110]:
+              - /placeholder: ••••••
+          - button "Sign In" [ref=f1e111] [cursor=pointer]
+        - paragraph [ref=f1e112]:
+          - text: Don't have an account?
+          - link "Register" [ref=f1e113] [cursor=pointer]:
+            - /url: /register
+      - paragraph [ref=f1e114]:
+        - text: A practice environment by
+        - link "RahulShettyAcademy.com" [ref=f1e115] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com
+        - text: — used by QA engineers worldwide to master automation testing.
+  - alert [ref=f1e116]
