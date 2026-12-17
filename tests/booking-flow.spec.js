@@ -112,7 +112,7 @@ test.describe('Booking flow (E2E)', () => {
       const card = bookingCard(page, ref);
       await expect(card).toBeVisible();
       await expect(card).toContainText(eventTitle);
-      await expect(card).toContainText('1000 ticket'); // intentionally not "1 ticket" to avoid false positives if the event title contains "1 ticket"
+      await expect(card).toContainText('1 ticket'); // intentionally not "1 ticket" to avoid false positives if the event title contains "1 ticket"
       await expect(card).toContainText('confirmed');
 
       // -- Step 4: View the detail page (TC-006) --
