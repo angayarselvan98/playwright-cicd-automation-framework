@@ -1,0 +1,787 @@
+{
+  "name": "Playwright Failure Email Alerts",
+  "nodes": [
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "owner": {
+          "__rl": true,
+          "mode": "list",
+          "value": "angayarselvan98",
+          "cachedResultName": "angayarselvan98",
+          "cachedResultUrl": "https://github.com/angayarselvan98"
+        },
+        "repository": {
+          "__rl": true,
+          "mode": "list",
+          "value": "Ci-Cd_Pipeline",
+          "cachedResultName": "Ci-Cd_Pipeline",
+          "cachedResultUrl": "https://github.com/angayarselvan98/Ci-Cd_Pipeline"
+        },
+        "events": [
+          "workflow_run"
+        ],
+        "options": {}
+      },
+      "id": "bd2082b8-ea46-460d-a429-02321fa447b7",
+      "name": "GitHub Actions Run Finished",
+      "type": "n8n-nodes-base.githubTrigger",
+      "typeVersion": 1,
+      "position": [
+        256,
+        608
+      ],
+      "webhookId": "2ae8a489-f2dd-4154-bdb9-d0ceae02f94c",
+      "credentials": {
+        "githubOAuth2Api": {
+          "id": "XkwuZPwx8hRQCvqV",
+          "name": "GitHub account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.body.action }}",
+              "rightValue": "completed",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              },
+              "id": "6f79c706-82bb-4a1c-a291-af1d363c23df"
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "3e2117a3-30c4-46c9-88d4-cf98b2383bd3",
+      "name": "Completed Run",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.4,
+      "position": [
+        640,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.workflow_run.artifacts_url }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "name",
+              "value": "playwright-report"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "76e92532-36a2-44b4-98e7-35e11fcfd60e",
+      "name": "List Run Artifacts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        992,
+        656
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "12UCzdjSfY2budGj",
+          "name": "GitHub account 3"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ ($json.artifacts || []).filter(a => a.name === 'playwright-report' && !a.expired).length }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              },
+              "id": "048fc40e-414d-4153-81a1-8e59fdc50904"
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "773f1cc8-984b-4fd3-9ec9-9f942ee6110f",
+      "name": "Run Has Report",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1312,
+        544
+      ]
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "artifacts",
+        "options": {}
+      },
+      "id": "d0fcff61-67f8-4993-b16a-b70f9632be1b",
+      "name": "Split Artifacts",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        1792,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.name }}",
+              "rightValue": "playwright-report",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              },
+              "id": "9b5f2d7b-8394-41d5-b66b-e8b796c08915"
+            },
+            {
+              "leftValue": "={{ $json.expired }}",
+              "rightValue": false,
+              "operator": {
+                "type": "boolean",
+                "operation": "false",
+                "singleValue": true
+              },
+              "id": "23abd4ec-e384-4fcd-ad95-ad6c7409bd50"
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "eb6262b0-e907-4cb8-9a98-a3fab5fd16b2",
+      "name": "Keep playwright-report",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.4,
+      "position": [
+        2016,
+        656
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "d4dfe19c-cff1-4d14-87ab-ac45c769c82a",
+      "name": "Keep Latest Report",
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [
+        2240,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "url": "=https://api.github.com/repos/{{ $('GitHub Actions Run Finished').first().json.body.repository.full_name }}/actions/runs/{{ $json.workflow_run.id }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "9a63a952-7133-44fb-9888-ba610929bdad",
+      "name": "Get Report Run",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        2464,
+        656
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "12UCzdjSfY2budGj",
+          "name": "GitHub account 3"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Keep Latest Report').item.json.archive_download_url }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          },
+          "timeout": 120000
+        }
+      },
+      "id": "7c8e379c-b5e2-4aa4-b6c0-bda16f1a8375",
+      "name": "Download Report Zip",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        2688,
+        656
+      ],
+      "credentials": {
+        "githubApi": {
+          "id": "12UCzdjSfY2budGj",
+          "name": "GitHub account 3"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "id": "738b874a-ef4e-4d54-9630-324fa75a6f83",
+      "name": "Unzip Report",
+      "type": "n8n-nodes-base.compression",
+      "typeVersion": 1.2,
+      "position": [
+        2912,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $input.first();\nconst bin = item.binary || {};\nlet report = null;\nfor (const key of Object.keys(bin)) {\n  const name = String(bin[key].fileName || '').toLowerCase();\n  if (!name.endsWith('.json')) continue;\n  try {\n    const buf = await this.helpers.getBinaryDataBuffer(0, key);\n    const data = JSON.parse(buf.toString('utf8'));\n    if (data && Array.isArray(data.suites)) { report = data; break; }\n  } catch (e) {}\n}\nconst reportMissing = !report;\nif (!report) report = { suites: [], stats: {} };\nconst missingNote = '<p style=\"color:#e65100\">Per-test details are not available: the playwright-report artifact has no JSON results file. Add the JSON reporter in playwright.config.ts: reporter: [[\"html\"], [\"json\", { outputFile: \"playwright-report/results.json\" }]]</p>';\n\nconst run = $('GitHub Actions Run Finished').first().json.body;\nconst wr = $('Get Report Run').first().json || {};\nconst strip = (s) => String(s || '').replace(/\\u001b\\[[0-9;]*m/g, '');\nconst esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\nconst fmt = (iso) => iso ? DateTime.fromISO(iso).setZone('Asia/Kolkata').toFormat('dd LLL yyyy, hh:mm:ss a') + ' IST' : 'n/a';\n\nconst failures = [];\nconst passedTests = [];\nconst walk = (suite, path) => {\n  const p = suite.title ? path.concat(suite.title) : path;\n  for (const spec of suite.specs || []) {\n    for (const test of spec.tests || []) {\n      const results = test.results || [];\n      const last = results[results.length - 1] || {};\n      if (test.status === 'expected' || test.status === 'flaky') {\n        passedTests.push({\n          testName: p.concat(spec.title).join(' > '),\n          file: spec.file + (spec.line ? ':' + spec.line : ''),\n          project: test.projectName || '',\n          result: test.status === 'flaky' ? 'passed (flaky, retried)' : 'passed',\n          durationSec: Math.round((last.duration || 0) / 100) / 10,\n        });\n        continue;\n      }\n      if (test.status !== 'unexpected') continue;\n      const err = (last.errors && last.errors[0]) || last.error || {};\n      failures.push({\n        testName: p.concat(spec.title).join(' > '),\n        file: spec.file + (spec.line ? ':' + spec.line : ''),\n        project: test.projectName || '',\n        status: last.status || 'failed',\n        attempts: results.length,\n        failedAt: fmt(last.startTime),\n        durationSec: Math.round((last.duration || 0) / 100) / 10,\n        errorMessage: strip(err.message).slice(0, 1500),\n        errorLocation: err.location ? err.location.file + ':' + err.location.line : '',\n        codeSnippet: strip(err.snippet).slice(0, 800),\n      });\n    }\n  }\n  for (const child of suite.suites || []) walk(child, p);\n};\nfor (const s of report.suites) walk(s, []);\n\nconst stats = report.stats || {};\nconst rows = failures.map((f, i) => '<tr><td>' + (i + 1) + '</td><td>' + esc(f.testName) + '</td><td>' + esc(f.file) + '</td><td>' + esc(f.project) + '</td><td>' + esc(f.failedAt) + '</td><td><pre style=\"white-space:pre-wrap;margin:0\">' + esc(f.errorMessage.slice(0, 500)) + '</pre></td></tr>').join('');\nconst failuresTableHtml = '<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"border-collapse:collapse;font-family:Arial;font-size:13px\"><tr style=\"background:#f2f2f2\"><th>#</th><th>Test case</th><th>File</th><th>Browser</th><th>Failed at</th><th>Error</th></tr>' + rows + '</table>';\nconst passedRows = passedTests.map((t, i) => '<tr><td>' + (i + 1) + '</td><td>' + esc(t.testName) + '</td><td>' + esc(t.file) + '</td><td>' + esc(t.project) + '</td><td>' + esc(t.result) + '</td><td>' + t.durationSec + 's</td></tr>').join('');\nconst passedTableHtml = '<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"border-collapse:collapse;font-family:Arial;font-size:13px\"><tr style=\"background:#f2f2f2\"><th>#</th><th>Test case</th><th>File</th><th>Browser</th><th>Result</th><th>Duration</th></tr>' + passedRows + '</table>';\nconst finalPassedTable = reportMissing ? missingNote : passedTableHtml;\nconst finalFailuresTable = reportMissing ? missingNote : failuresTableHtml;\nconst totalSec = Math.round((stats.duration || 0) / 1000);\nconst totalDuration = Math.floor(totalSec / 60) + 'm ' + (totalSec % 60) + 's';\n\nreturn [{ json: {\n  repo: (run.repository || {}).full_name || '',\n  branch: wr.head_branch || '',\n  commitSha: String(wr.head_sha || '').slice(0, 7),\n  commitMessage: (wr.head_commit || {}).message || '',\n  triggeredBy: (wr.actor || {}).login || '',\n  workflowName: wr.name || '',\n  runNumber: wr.run_number || '',\n  runUrl: wr.html_url || '',\n  runStartedAt: fmt(wr.run_started_at || stats.startTime),\n  passed: stats.expected || 0,\n  failed: failures.length,\n  flaky: stats.flaky || 0,\n  skipped: stats.skipped || 0,\n  failedCount: failures.length,\n  totalCount: passedTests.length + failures.length + (stats.skipped || 0),\n  totalDuration,\n  reportDate: DateTime.now().setZone('Asia/Kolkata').toFormat('dd LLL yyyy'),\n  conclusion: wr.conclusion || '',\n  reportMissing,\n  failures,\n  failuresTableHtml: finalFailuresTable,\n  passedTests,\n  passedTableHtml: finalPassedTable,\n} }];"
+      },
+      "id": "e96faf41-5910-471f-8b40-dcbe983cff27",
+      "name": "Parse Test Results",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3136,
+        656
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.failedCount }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              },
+              "id": "be84feb8-08c7-44df-9242-ac32662da44a"
+            },
+            {
+              "leftValue": "={{ $json.conclusion }}",
+              "rightValue": "success",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              },
+              "id": "8c64bea2-3b92-455b-9b81-e6eaf416955d"
+            }
+          ],
+          "combinator": "or"
+        },
+        "options": {}
+      },
+      "id": "89427083-135e-420c-bc5a-6b2d067b104e",
+      "name": "Any Test Failed",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        3472,
+        736
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=These Playwright tests failed in GitHub Actions run #{{ $json.runNumber }} of {{ $json.repo }} (commit {{ $json.commitSha }}: \"{{ $json.commitMessage }}\").\n\nFailed tests (JSON):\n{{ JSON.stringify($json.failures, null, 2) }}\n\nFor each failed test, explain in plain language the most likely reason it failed (for example: element not found or changed selector, assertion mismatch, timeout or slow page, network or API error, test data problem, environment issue) and suggest one concrete fix. Base your reasoning only on the error message, location and code snippet given.\n\nReturn HTML only, no markdown and no code fences. For each test use:\n<h3>[test name]</h3><ul><li><b>Failure type:</b> ...</li><li><b>Reason:</b> ...</li><li><b>Suggested fix:</b> ...</li></ul>",
+        "batching": {}
+      },
+      "id": "5c3b5e57-8a84-4844-8411-a71285262f8e",
+      "name": "Explain Failure Reasons",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        4176,
+        640
+      ]
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-6.1-terra"
+        },
+        "builtInTools": {},
+        "options": {}
+      },
+      "id": "2822fa1c-1664-48b6-bdd8-68e81f0024e7",
+      "name": "OpenAI Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        4080,
+        912
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": null,
+          "name": "Gateway credits",
+          "__aiGatewayManaged": true
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "angayarselvan98@gmail.com",
+        "subject": "=Playwright: {{ $('Parse Test Results').item.json.failedCount }} test(s) failed on {{ $('Parse Test Results').item.json.branch }} - {{ $('Parse Test Results').item.json.repo }} run #{{ $('Parse Test Results').item.json.runNumber }}",
+        "message": "=<div style=\"font-family:Arial;font-size:14px\">\n<h2 style=\"color:#c62828\">Playwright test failures</h2>\n<p><b>Repository:</b> {{ $('Parse Test Results').item.json.repo }}<br>\n<b>Branch:</b> {{ $('Parse Test Results').item.json.branch }}<br>\n<b>Commit:</b> {{ $('Parse Test Results').item.json.commitSha }} - {{ $('Parse Test Results').item.json.commitMessage }}<br>\n<b>Pushed by:</b> {{ $('Parse Test Results').item.json.triggeredBy }}<br>\n<b>Run started:</b> {{ $('Parse Test Results').item.json.runStartedAt }}<br>\n<b>Results:</b> {{ $('Parse Test Results').item.json.passed }} passed, {{ $('Parse Test Results').item.json.failed }} failed, {{ $('Parse Test Results').item.json.flaky }} flaky, {{ $('Parse Test Results').item.json.skipped }} skipped<br>\n<b>GitHub Actions run:</b> <a href=\"{{ $('Parse Test Results').item.json.runUrl }}\">{{ $('Parse Test Results').item.json.runUrl }}</a></p>\n<h3>Failed test cases</h3>\n{{ $('Parse Test Results').item.json.failuresTableHtml }}\n<h3>Why they failed</h3>\n{{ String($json.text || '').replace(/^\\s*```(html)?/i, '').replace(/```\\s*$/, '') }}\n</div>",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "3bd0af52-0db7-439f-966d-e63839618c66",
+      "name": "Email Failure Report",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        4656,
+        640
+      ],
+      "webhookId": "7728b46f-d128-4cf1-9f2c-a05a85e2e67f",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "FEpXdkpoWv8wFUvl",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "angayarselvan98@gmail.com",
+        "subject": "=Today's regression passed without fail ({{ $json.reportDate }}) - {{ $json.repo }} run #{{ $json.runNumber }}",
+        "message": "=<div style=\"font-family:Arial;font-size:14px\">\n<h2 style=\"color:#2e7d32\">Today's regression passed without fail</h2>\n<p>{{ $json.reportMissing ? 'The GitHub Actions run finished successfully' : 'All ' + ($json.passed + $json.flaky) + ' executed Playwright tests passed' }} on {{ $json.reportDate }}.</p>\n<p><b>Repository:</b> {{ $json.repo }}<br>\n<b>Workflow:</b> {{ $json.workflowName }} (run #{{ $json.runNumber }})<br>\n<b>Branch:</b> {{ $json.branch }}<br>\n<b>Commit:</b> {{ $json.commitSha }} - {{ $json.commitMessage }}<br>\n<b>Pushed by:</b> {{ $json.triggeredBy }}<br>\n<b>Run started:</b> {{ $json.runStartedAt }}<br>\n<b>Total duration:</b> {{ $json.totalDuration }}<br>\n<b>Results:</b> {{ $json.totalCount }} total, {{ $json.passed }} passed, {{ $json.flaky }} flaky (passed on retry), {{ $json.skipped }} skipped, 0 failed<br>\n<b>GitHub Actions run:</b> <a href=\"{{ $json.runUrl }}\">{{ $json.runUrl }}</a></p>\n<h3>Test cases</h3>\n{{ $json.passedTableHtml }}\n</div>",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "c3b8318e-ff87-4417-b249-c7929466fc79",
+      "name": "Email Pass Report",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        3712,
+        912
+      ],
+      "webhookId": "8c6827e1-fb36-426e-a738-3cec66ca43fb",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "FEpXdkpoWv8wFUvl",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "angayarselvan98@gmail.com",
+        "subject": "=Playwright run #{{ $('GitHub Actions Run Finished').item.json.body.workflow_run.run_number }} finished without a report ({{ $('GitHub Actions Run Finished').item.json.body.workflow_run.conclusion }}) - {{ $('GitHub Actions Run Finished').item.json.body.repository.full_name }}",
+        "message": "=<div style=\"font-family:Arial;font-size:14px\">\n<h2 style=\"color:#e65100\">GitHub Actions run finished without a Playwright report</h2>\n<p>The run below finished, but it did not upload a <b>playwright-report</b> artifact, so no test results are available.</p>\n<p><b>Repository:</b> {{ $('GitHub Actions Run Finished').item.json.body.repository.full_name }}<br>\n<b>Workflow:</b> {{ $('GitHub Actions Run Finished').item.json.body.workflow_run.name }} (run #{{ $('GitHub Actions Run Finished').item.json.body.workflow_run.run_number }})<br>\n<b>Status:</b> {{ $('GitHub Actions Run Finished').item.json.body.workflow_run.conclusion }}<br>\n<b>Branch:</b> {{ $('GitHub Actions Run Finished').item.json.body.workflow_run.head_branch }}<br>\n<b>Commit:</b> {{ ($('GitHub Actions Run Finished').item.json.body.workflow_run.head_sha || '').slice(0, 7) }} - {{ ($('GitHub Actions Run Finished').item.json.body.workflow_run.head_commit || {}).message }}<br>\n<b>Triggered by:</b> {{ ($('GitHub Actions Run Finished').item.json.body.workflow_run.triggering_actor || {}).login }}<br>\n<b>Run started:</b> {{ $('GitHub Actions Run Finished').item.json.body.workflow_run.run_started_at ? DateTime.fromISO($('GitHub Actions Run Finished').item.json.body.workflow_run.run_started_at).setZone('Asia/Kolkata').toFormat('dd LLL yyyy, hh:mm:ss a') + ' IST' : 'n/a' }}<br>\n<b>GitHub Actions run:</b> <a href=\"{{ $('GitHub Actions Run Finished').item.json.body.workflow_run.html_url }}\">{{ $('GitHub Actions Run Finished').item.json.body.workflow_run.html_url }}</a></p>\n</div>",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "a831a7ac-5504-4084-8a94-62f38606b626",
+      "name": "Email No Report",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1456,
+        816
+      ],
+      "webhookId": "47cb6f2c-06db-4d8a-b91f-dab04f866f0b",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "FEpXdkpoWv8wFUvl",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "## 1. Start: GitHub run finished\n| What | Details |\n|---|---|\n| Task | Starts this workflow every time a GitHub Actions run finishes in the Ci-Cd_Pipeline repo |\n| Output | The run details (repo, branch, commit, result) |",
+        "height": 224,
+        "width": 352,
+        "color": 7
+      },
+      "id": "06083297-ad55-4ebb-900d-e3f2be176781",
+      "name": "Note - Start",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        128,
+        816
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 2. Find run report\n| What | Details |\n|---|---|\n| Task | Keeps only completed runs and asks GitHub for the playwright-report file of that run |\n| Then | Checks if the report exists. Yes = go to step 3. No = send the \"No Report\" email |",
+        "height": 176,
+        "width": 640,
+        "color": 5
+      },
+      "id": "709fc7ec-281b-4a07-9482-a3357e9d3e8f",
+      "name": "Note - Find Report",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        592,
+        880
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 3. Fetch test results, Picks the latest report, downloads the zip, unzips it and reads every test result \n| What | Details |\n|---|---|\n| Task | Picks the latest report, downloads the zip, unzips it and reads every test result |\n| Output | Counts of passed / failed tests, failure details and HTML tables for the email |",
+        "height": 224,
+        "width": 1504,
+        "color": 4
+      },
+      "id": "e6e901f5-be44-417a-ae60-177e1dbc8386",
+      "name": "Note - Fetch Results",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1792,
+        896
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 4. Did any test fail?\n| Answer | What happens |\n|---|---|\n| Yes | Go to step 5 (failure report) |\n| No | Send the \"All Passed\" email |",
+        "height": 80,
+        "color": 6
+      },
+      "id": "471ca9a2-f8e6-495c-9509-e963851dd6b7",
+      "name": "Note - Decision",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3408,
+        624
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 5. Send failure report\n| What | Details |\n|---|---|\n| Task | AI reads each failed test and explains the likely reason and a suggested fix |\n| Output | Emails the failed tests list with the AI explanations |",
+        "height": 208,
+        "width": 512,
+        "color": 3
+      },
+      "id": "c091b396-0905-4f48-b9d4-4c1bde5b9422",
+      "name": "Note - Failure Email",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4272,
+        848
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 6. Send pass report",
+        "height": 80,
+        "width": 272,
+        "color": 4
+      },
+      "id": "7acf66f2-cc64-4393-9778-5f301c938303",
+      "name": "Note - Pass Email",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3648,
+        1088
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Send no-report email\n| What | Details |\n|---|---|\n| When | The run had no playwright-report file (missing or expired) |\n| Task | Emails a notice that no test results were found |",
+        "height": 80,
+        "color": 2
+      },
+      "id": "1cd34d9a-3c37-45c0-afd9-0c9c23a866e5",
+      "name": "Note - No Report Email",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1408,
+        992
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "GitHub Actions Run Finished": {
+      "main": [
+        [
+          {
+            "node": "Completed Run",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Completed Run": {
+      "main": [
+        [
+          {
+            "node": "List Run Artifacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "List Run Artifacts": {
+      "main": [
+        [
+          {
+            "node": "Run Has Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Has Report": {
+      "main": [
+        [
+          {
+            "node": "Split Artifacts",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Email No Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Artifacts": {
+      "main": [
+        [
+          {
+            "node": "Keep playwright-report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Keep playwright-report": {
+      "main": [
+        [
+          {
+            "node": "Keep Latest Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Keep Latest Report": {
+      "main": [
+        [
+          {
+            "node": "Get Report Run",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Report Run": {
+      "main": [
+        [
+          {
+            "node": "Download Report Zip",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Report Zip": {
+      "main": [
+        [
+          {
+            "node": "Unzip Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Unzip Report": {
+      "main": [
+        [
+          {
+            "node": "Parse Test Results",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Test Results": {
+      "main": [
+        [
+          {
+            "node": "Any Test Failed",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Any Test Failed": {
+      "main": [
+        [
+          {
+            "node": "Explain Failure Reasons",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Email Pass Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Explain Failure Reasons": {
+      "main": [
+        [
+          {
+            "node": "Email Failure Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Explain Failure Reasons",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timezone": "Asia/Kolkata"
+  },
+  "versionId": "6b0d9580-6b36-4000-851d-b85a1096332e",
+  "meta": {
+    "instanceId": "e9ca9d858961dd2c7540caf20689692f24bd90da9dd76ac8199a896aa576d352"
+  },
+  "nodeGroups": [
+    {
+      "id": "9bb5f18a-cb87-4789-a9ce-9a530da0dc1d",
+      "name": "Find run report",
+      "nodeIds": [
+        "3e2117a3-30c4-46c9-88d4-cf98b2383bd3",
+        "76e92532-36a2-44b4-98e7-35e11fcfd60e"
+      ],
+      "description": "After any finished GitHub Actions run (any branch): looks up the playwright-report artifact of that same run"
+    },
+    {
+      "id": "1800c310-a784-4522-b8b5-bdaf34d80e37",
+      "name": "Fetch test results",
+      "nodeIds": [
+        "d0fcff61-67f8-4993-b16a-b70f9632be1b",
+        "eb6262b0-e907-4cb8-9a98-a3fab5fd16b2",
+        "d4dfe19c-cff1-4d14-87ab-ac45c769c82a",
+        "9a63a952-7133-44fb-9888-ba610929bdad",
+        "7c8e379c-b5e2-4aa4-b6c0-bda16f1a8375",
+        "738b874a-ef4e-4d54-9630-324fa75a6f83",
+        "e96faf41-5910-471f-8b40-dcbe983cff27"
+      ],
+      "description": "After any finished GitHub Actions run (any branch): downloads that run's playwright-report and reads every test result"
+    },
+    {
+      "id": "b79e59ed-3c79-463f-91a0-f49e24a499ec",
+      "name": "Send failure report",
+      "nodeIds": [
+        "5c3b5e57-8a84-4844-8411-a71285262f8e",
+        "2822fa1c-1664-48b6-bdd8-68e81f0024e7",
+        "3bd0af52-0db7-439f-966d-e63839618c66"
+      ],
+      "description": "When any test fails: AI explains each likely cause, then emails the failed tests and reasons"
+    }
+  ],
+  "id": "MwdOGkq1xJsrV8F0",
+  "tags": []
+}
